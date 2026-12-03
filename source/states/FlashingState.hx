@@ -44,10 +44,6 @@ class FlashingState extends MusicBeatState
 		FlxTween.tween(texts, {alpha: 1.0}, 0.5, {
 			onComplete: (_) -> updateItems()
 		});
-
-		#if mobile
-		addBackButton();
-		#end
 	}
 
 	override function update(elapsed:Float)

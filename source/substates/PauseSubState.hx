@@ -144,7 +144,7 @@ class PauseSubState extends MusicBeatSubstate
 		super.create();
 
 		#if mobile
-		addMenuControls();
+		enableSwipe();
 		#end
 	}
 	

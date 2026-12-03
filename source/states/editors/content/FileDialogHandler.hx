@@ -6,7 +6,6 @@ import openfl.events.IOErrorEvent;
 import flash.net.FileFilter;
 
 import haxe.Exception;
-import sys.io.File;
 import lime.ui.*;
 
 import flixel.FlxBasic;

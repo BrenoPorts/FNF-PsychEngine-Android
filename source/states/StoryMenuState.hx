@@ -186,6 +186,10 @@ class StoryMenuState extends MusicBeatState
 		changeDifficulty();
 
 		super.create();
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 
 	override function closeSubState() {
@@ -259,6 +263,24 @@ class StoryMenuState extends MusicBeatState
 				changeDifficulty(-1);
 			else if (changeDiff)
 				changeDifficulty();
+
+			#if mobile
+			if (this == MobileInput.topState())
+			{
+				var camera:FlxCamera = TouchUtil.getStateCamera(this);
+				if (TouchUtil.tapped(leftArrow, camera))
+					changeDifficulty(-1);
+				else if (TouchUtil.tapped(rightArrow, camera))
+					changeDifficulty(1);
+				else
+					MobileControls.handleList(this, cast grpWeekText.members, curWeek, function(change:Int)
+					{
+						changeWeek(change);
+						FlxG.sound.play(Paths.sound('scrollMenu'));
+						changeDifficulty();
+					});
+			}
+			#end
 
 			if(FlxG.keys.justPressed.CONTROL)
 			{

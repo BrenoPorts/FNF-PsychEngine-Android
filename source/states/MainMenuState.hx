@@ -17,7 +17,7 @@ class MainMenuState extends MusicBeatState
 	public static var psychEngineVersion:String = '1.0.4'; // This is also used for Discord RPC
 	public static var curSelected:Int = 0;
 	public static var curColumn:MainMenuColumn = CENTER;
-	var allowMouse:Bool = true; //Turn this off to block mouse movement in menus
+	var allowMouse:Bool = #if mobile false #else true #end;
 
 	var menuItems:FlxTypedGroup<FlxSprite>;
 	var leftItem:FlxSprite;
@@ -104,6 +104,10 @@ class MainMenuState extends MusicBeatState
 		add(fnfVer);
 		changeItem();
 
+		#if mobile
+		addMenuControls();
+		#end
+
 		#if ACHIEVEMENTS_ALLOWED
 		// Unlocks "Freaky on a Friday Night" achievement if it's a Friday and between 18:00 PM and 23:59 PM
 		var leDate = Date.now();
@@ -125,6 +129,49 @@ class MainMenuState extends MusicBeatState
 
 		FlxG.camera.follow(camFollow, null, 0.15);
 	}
+
+	#if mobile
+	function handleTouch()
+	{
+		if (this != MobileInput.topState())
+			return;
+
+		var camera:FlxCamera = TouchUtil.getStateCamera(this);
+		var tappedColumn:Null<MainMenuColumn> = null;
+		var tappedIndex:Int = -1;
+
+		if (leftItem != null && TouchUtil.tapped(leftItem, camera))
+			tappedColumn = LEFT;
+		else if (rightItem != null && TouchUtil.tapped(rightItem, camera))
+			tappedColumn = RIGHT;
+		else
+		{
+			for (i in 0...optionShit.length)
+			{
+				if (TouchUtil.tapped(menuItems.members[i], camera))
+				{
+					tappedColumn = CENTER;
+					tappedIndex = i;
+					break;
+				}
+			}
+		}
+
+		if (tappedColumn == null)
+			return;
+
+		if (tappedColumn == curColumn && (tappedColumn != CENTER || tappedIndex == curSelected))
+		{
+			MobileInput.inject('accept');
+			return;
+		}
+
+		curColumn = tappedColumn;
+		if (tappedColumn == CENTER)
+			curSelected = tappedIndex;
+		changeItem();
+	}
+	#end
 
 	function createMenuItem(name:String, x:Float, y:Float):FlxSprite
 	{
@@ -225,6 +272,10 @@ class MainMenuState extends MusicBeatState
 				timeNotMoving += elapsed;
 				if(timeNotMoving > 2) FlxG.mouse.visible = false;
 			}
+
+			#if mobile
+			handleTouch();
+			#end
 
 			switch(curColumn)
 			{

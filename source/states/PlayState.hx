@@ -228,6 +228,10 @@ class PlayState extends MusicBeatState
 	private var singAnimations:Array<String> = ['singLEFT', 'singDOWN', 'singUP', 'singRIGHT'];
 
 	public var inCutscene:Bool = false;
+	#if mobile
+	public var hitbox:mobile.Hitbox;
+	public var pauseButton:mobile.MobileButton;
+	#end
 	public var skipCountdown:Bool = false;
 	var songLength:Float = 0;
 
@@ -613,6 +617,14 @@ class PlayState extends MusicBeatState
 
 		FlxG.stage.addEventListener(KeyboardEvent.KEY_DOWN, onKeyPress);
 		FlxG.stage.addEventListener(KeyboardEvent.KEY_UP, onKeyRelease);
+
+		#if mobile
+		addMobileCamera();
+		hitbox = MobileControls.createHitbox(this, mobileCamera, ClientPrefs.data.invisibleHitbox);
+		add(hitbox);
+		pauseButton = MobileControls.createPauseButton(this, mobileCamera, ClientPrefs.data.invisiblePauseButton);
+		add(pauseButton);
+		#end
 
 		//PRECACHING THINGS THAT GET USED FREQUENTLY TO AVOID LAGSPIKES
 		if(ClientPrefs.data.hitsoundVolume > 0) Paths.sound('hitsound');
@@ -1697,6 +1709,11 @@ class PlayState extends MusicBeatState
 			botplayTxt.alpha = 1 - Math.sin((Math.PI * botplaySine) / 180);
 		}
 
+		#if mobile
+		if (pauseButton != null)
+			pauseButton.visible = startedCountdown && canPause && !inCutscene && !endingSong;
+		#end
+
 		if (controls.PAUSE && startedCountdown && canPause)
 		{
 			var ret:Dynamic = callOnScripts('onPause', null, true);
@@ -2004,7 +2021,7 @@ class PlayState extends MusicBeatState
 				persistentDraw = false;
 				FlxTimer.globalManager.clear();
 				FlxTween.globalManager.clear();
-				FlxG.camera.setFilters([]);
+				FlxG.camera.filters = [];
 
 				if(GameOverSubstate.deathDelay > 0)
 				{
@@ -2834,6 +2851,14 @@ class PlayState extends MusicBeatState
 				if(pressArray[i] && strumsBlocked[i] != true)
 					keyPressed(i);
 
+		#if mobile
+		var touchReleaseArray:Array<Bool> = [for (key in keysArray) MobileInput.check(key, JUST_RELEASED)];
+		if(!controls.controllerMode)
+			for (i in 0...keysArray.length)
+				if(MobileInput.check(keysArray[i], JUST_PRESSED) && strumsBlocked[i] != true)
+					keyPressed(i);
+		#end
+
 		if (startedCountdown && !inCutscene && !boyfriend.stunned && generatedMusic)
 		{
 			if (notes.length > 0) {
@@ -2866,6 +2891,13 @@ class PlayState extends MusicBeatState
 			for (i in 0...releaseArray.length)
 				if(releaseArray[i] || strumsBlocked[i] == true)
 					keyReleased(i);
+
+		#if mobile
+		if(!controls.controllerMode && touchReleaseArray.contains(true))
+			for (i in 0...touchReleaseArray.length)
+				if(touchReleaseArray[i])
+					keyReleased(i);
+		#end
 	}
 
 	function noteMiss(daNote:Note):Void { //You didn't hit the key and let it go offscreen, also used by Hurt Notes
@@ -3183,7 +3215,7 @@ class PlayState extends MusicBeatState
 		FlxG.stage.removeEventListener(KeyboardEvent.KEY_DOWN, onKeyPress);
 		FlxG.stage.removeEventListener(KeyboardEvent.KEY_UP, onKeyRelease);
 
-		FlxG.camera.setFilters([]);
+		FlxG.camera.filters = [];
 
 		#if FLX_PITCH FlxG.sound.music.pitch = 1; #end
 		FlxG.animationTimeScale = 1;

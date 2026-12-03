@@ -110,6 +110,10 @@ class ControlsSubState extends MusicBeatSubstate
 		add(text);
 
 		createTexts();
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 
 	var lastID:Int = 0;

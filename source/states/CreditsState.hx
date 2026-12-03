@@ -128,6 +128,10 @@ class CreditsState extends MusicBeatState
 		intendedColor = bg.color;
 		changeSelection();
 		super.create();
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 
 	var quitting:Bool = false;
@@ -159,6 +163,17 @@ class CreditsState extends MusicBeatState
 					changeSelection(shiftMult);
 					holdTime = 0;
 				}
+
+				#if mobile
+				MobileControls.handleList(this, cast grpOptions.members, curSelected, function(change:Int)
+				{
+					if(!unselectableCheck(curSelected + change))
+					{
+						changeSelection(change);
+						holdTime = 0;
+					}
+				});
+				#end
 
 				if(controls.UI_DOWN || controls.UI_UP)
 				{

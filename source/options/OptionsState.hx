@@ -6,6 +6,7 @@ import backend.StageData;
 class OptionsState extends MusicBeatState
 {
 	var options:Array<String> = [
+		#if mobile 'Mobile Options', #end
 		'Note Colors',
 		'Controls',
 		'Adjust Delay and Combo',
@@ -22,6 +23,10 @@ class OptionsState extends MusicBeatState
 	function openSelectedSubstate(label:String) {
 		switch(label)
 		{
+			#if mobile
+			case 'Mobile Options':
+				openSubState(new options.MobileOptionsSubState());
+			#end
 			case 'Note Colors':
 				openSubState(new options.NotesColorSubState());
 			case 'Controls':
@@ -63,7 +68,7 @@ class OptionsState extends MusicBeatState
 		{
 			var optionText:Alphabet = new Alphabet(0, 0, Language.getPhrase('options_$option', option), true);
 			optionText.screenCenter();
-			optionText.y += (92 * (num - (options.length / 2))) + 45;
+			optionText.y += (#if mobile 80 #else 92 #end * (num - (options.length / 2))) + #if mobile 40 #else 45 #end;
 			grpOptions.add(optionText);
 		}
 
@@ -76,6 +81,10 @@ class OptionsState extends MusicBeatState
 		ClientPrefs.saveSettings();
 
 		super.create();
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 
 	override function closeSubState()
@@ -94,6 +103,10 @@ class OptionsState extends MusicBeatState
 			changeSelection(-1);
 		if (controls.UI_DOWN_P)
 			changeSelection(1);
+
+		#if mobile
+		MobileControls.handleList(this, cast grpOptions.members, curSelected, changeSelection);
+		#end
 
 		if (controls.BACK)
 		{

@@ -189,6 +189,10 @@ class FreeplayState extends MusicBeatState
 		changeSelection();
 		updateTexts();
 		super.create();
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 
 	override function closeSubState()
@@ -286,6 +290,14 @@ class FreeplayState extends MusicBeatState
 					FlxG.sound.play(Paths.sound('scrollMenu'), 0.2);
 					changeSelection(-shiftMult * FlxG.mouse.wheel, false);
 				}
+
+				#if mobile
+				MobileControls.handleList(this, cast grpSongs.members, curSelected, function(change:Int)
+				{
+					changeSelection(change);
+					holdTime = 0;
+				});
+				#end
 			}
 
 			if (controls.UI_LEFT_P)

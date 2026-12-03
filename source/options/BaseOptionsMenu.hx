@@ -103,6 +103,10 @@ class BaseOptionsMenu extends MusicBeatSubstate
 
 		changeSelection();
 		reloadCheckboxes();
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 
 	public function addOption(option:Option) {
@@ -138,6 +142,10 @@ class BaseOptionsMenu extends MusicBeatSubstate
 		{
 			changeSelection(1);
 		}
+
+		#if mobile
+		MobileControls.handleList(this, cast grpOptions.members, curSelected, changeSelection, curOption.type == BOOL ? 'accept' : 'ui_right');
+		#end
 
 		if (controls.BACK) {
 			close();

@@ -125,6 +125,10 @@ class AchievementsMenuState extends MusicBeatState
 		
 		FlxG.camera.follow(camFollow, null, 0.15);
 		FlxG.camera.scroll.y = -FlxG.height;
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 
 	function makeAchievement(achievement:String, data:Achievement, unlocked:Bool, mod:String = null)
@@ -197,6 +201,14 @@ class AchievementsMenuState extends MusicBeatState
 				}
 			}
 			
+			#if mobile
+			MobileControls.handleList(this, cast grpOptions.members, curSelected, function(change:Int)
+			{
+				curSelected += change;
+				_changeSelection();
+			}, 'reset');
+			#end
+
 			if(controls.RESET && (options[curSelected].unlocked || options[curSelected].curProgress > 0))
 			{
 				openSubState(new ResetAchievementSubstate());
@@ -290,6 +302,10 @@ class ResetAchievementSubstate extends MusicBeatSubstate
 		noText.scrollFactor.set();
 		add(noText);
 		updateOptions();
+
+		#if mobile
+		addBackButton();
+		#end
 	}
 
 	override function update(elapsed:Float)
@@ -302,6 +318,10 @@ class ResetAchievementSubstate extends MusicBeatSubstate
 		}
 
 		super.update(elapsed);
+
+		#if mobile
+		MobileControls.handleChoice(this, onYes, yesText, noText);
+		#end
 
 		if(controls.UI_LEFT_P || controls.UI_RIGHT_P) {
 			onYes = !onYes;

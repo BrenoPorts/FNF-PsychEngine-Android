@@ -1,0 +1,22 @@
+{
+  "cache": ".cache/funkin-optimizer",
+  "png_level": 2,
+  "png_strip": true,
+  "targets": [
+    {
+      "path": "assets",
+      "kinds": [
+        "png",
+        "json",
+        "xml"
+      ]
+    }
+  ],
+  "exclude": [
+    "**/.git/**",
+    "**/.github/**",
+    "assets/fonts/**",
+    "assets/exclude/**",
+    "**/*.fopt-tmp"
+  ]
+}

@@ -142,6 +142,10 @@ class PauseSubState extends MusicBeatSubstate
 		cameras = [FlxG.cameras.list[FlxG.cameras.list.length - 1]];
 
 		super.create();
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 	
 	function getPauseSong()
@@ -186,6 +190,10 @@ class PauseSubState extends MusicBeatSubstate
 		{
 			changeSelection(1);
 		}
+
+		#if mobile
+		MobileControls.handleList(this, cast grpMenuShit.members, curSelected, changeSelection);
+		#end
 
 		var daSelected:String = menuItems[curSelected];
 		switch (daSelected)

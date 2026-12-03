@@ -171,6 +171,10 @@ class NoteOffsetState extends MusicBeatState
 		FlxG.sound.playMusic(Paths.music('offsetSong'), 1, true);
 
 		super.create();
+
+		#if mobile
+		addBackButton();
+		#end
 	}
 
 	var holdTime:Float = 0;

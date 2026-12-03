@@ -92,6 +92,10 @@ class LanguageSubState extends MusicBeatSubstate
 			grpLanguages.add(text);
 		}
 		changeSelected();
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 
 	var changedLanguage:Bool = false;
@@ -106,6 +110,10 @@ class LanguageSubState extends MusicBeatSubstate
 			changeSelected(1 * mult);
 		if(FlxG.mouse.wheel != 0)
 			changeSelected(FlxG.mouse.wheel * mult);
+
+		#if mobile
+		MobileControls.handleList(this, cast grpLanguages.members, curSelected, changeSelected);
+		#end
 
 		if(controls.BACK)
 		{

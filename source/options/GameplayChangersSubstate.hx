@@ -137,6 +137,10 @@ class GameplayChangersSubstate extends MusicBeatSubstate
 
 		changeSelection();
 		reloadCheckboxes();
+
+		#if mobile
+		addMenuControls();
+		#end
 	}
 
 	var nextAccept:Int = 5;
@@ -149,6 +153,10 @@ class GameplayChangersSubstate extends MusicBeatSubstate
 
 		if (controls.UI_DOWN_P)
 			changeSelection(1);
+
+		#if mobile
+		MobileControls.handleList(this, cast grpOptions.members, curSelected, changeSelection, curOption.type == BOOL ? 'accept' : 'ui_right');
+		#end
 
 		if (controls.BACK)
 		{

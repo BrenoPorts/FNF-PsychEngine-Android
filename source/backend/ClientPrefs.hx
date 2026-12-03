@@ -77,6 +77,9 @@ import states.TitleState;
 	public var discordRPC:Bool = true;
 	public var loadingScreen:Bool = true;
 	public var language:String = 'en-US';
+	public var invisibleHitbox:Bool = false;
+	public var invisiblePauseButton:Bool = false;
+	public var storageType:String = 'Data';
 }
 
 class ClientPrefs {

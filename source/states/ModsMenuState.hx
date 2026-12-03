@@ -174,7 +174,11 @@ class ModsMenuState extends MusicBeatState
 
 			FlxG.autoPause = false;
 			changeSelectedMod();
-			return super.create();
+			super.create();
+			#if mobile
+			addBackButton();
+			#end
+			return;
 		}
 		//
 
@@ -295,6 +299,10 @@ class ModsMenuState extends MusicBeatState
 
 		changeSelectedMod();
 		super.create();
+
+		#if mobile
+		addBackButton();
+		#end
 	}
 	
 	var nextAttempt:Float = 1;

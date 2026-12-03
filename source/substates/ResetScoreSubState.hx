@@ -72,6 +72,10 @@ class ResetScoreSubState extends MusicBeatSubstate
 		
 		for(letter in yesText.letters) letter.color = FlxColor.RED;
 		updateOptions();
+
+		#if mobile
+		addBackButton();
+		#end
 	}
 
 	override function update(elapsed:Float)
@@ -84,6 +88,10 @@ class ResetScoreSubState extends MusicBeatSubstate
 			spr.alpha += elapsed * 2.5;
 		}
 		if(week == -1) icon.alpha += elapsed * 2.5;
+
+		#if mobile
+		MobileControls.handleChoice(this, onYes, yesText, noText);
+		#end
 
 		if(controls.UI_LEFT_P || controls.UI_RIGHT_P) {
 			FlxG.sound.play(Paths.sound('scrollMenu'), 1);

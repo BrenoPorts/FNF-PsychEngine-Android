@@ -25,6 +25,42 @@ class MusicBeatSubstate extends FlxSubState
 	inline function get_controls():Controls
 		return Controls.instance;
 
+	#if mobile
+	public var mobileCamera:FlxCamera;
+	public var backButton:mobile.MobileButton;
+
+	public function addMobileCamera():FlxCamera
+	{
+		if(mobileCamera == null) mobileCamera = MobileControls.createCamera();
+		return mobileCamera;
+	}
+
+	public function addBackButton():mobile.MobileButton
+	{
+		if(backButton != null) return backButton;
+		backButton = MobileControls.createBackButton(this, addMobileCamera());
+		add(backButton);
+		return backButton;
+	}
+
+	public function enableSwipe():Void
+		MobileInput.addSwipeState(this);
+
+	public function addMenuControls():Void
+	{
+		enableSwipe();
+		addBackButton();
+	}
+
+	override function destroy()
+	{
+		MobileInput.removeSwipeState(this);
+		MobileControls.destroyCamera(mobileCamera);
+		mobileCamera = null;
+		super.destroy();
+	}
+	#end
+
 	override function update(elapsed:Float)
 	{
 		//everyStep();

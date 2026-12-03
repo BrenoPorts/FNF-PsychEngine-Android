@@ -44,6 +44,10 @@ class FlashingState extends MusicBeatState
 		FlxTween.tween(texts, {alpha: 1.0}, 0.5, {
 			onComplete: (_) -> updateItems()
 		});
+
+		#if mobile
+		addBackButton();
+		#end
 	}
 
 	override function update(elapsed:Float)
@@ -52,6 +56,10 @@ class FlashingState extends MusicBeatState
 			super.update(elapsed);
 			return;
 		}
+		#if mobile
+		MobileControls.handleChoice(this, isYes);
+		#end
+
 		var back:Bool = controls.BACK;
 		if (controls.UI_LEFT_P || controls.UI_RIGHT_P) {
 			FlxG.sound.play(Paths.sound("scrollMenu"), 0.7);

@@ -39,6 +39,70 @@ class FreeplayState extends MusicBeatState
 	private var curPlaying:Bool = false;
 
 	private var iconArray:Array<HealthIcon> = [];
+	private var grpIcons:FlxTypedGroup<HealthIcon>;
+
+	static var cacheKey:String = null;
+	static var cachedSongs:Array<SongMetadata> = null;
+	static var cachedWeeksList:Array<String> = null;
+	static var cachedWeeksLoaded:Map<String, WeekData> = null;
+
+	public static function clearCache()
+	{
+		cacheKey = null;
+		cachedSongs = null;
+		cachedWeeksList = null;
+		cachedWeeksLoaded = null;
+	}
+
+	static function getCacheKey():String
+	{
+		var key:String = #if mobile StorageUtil.currentPath + '|' + #end '';
+		#if MODS_ALLOWED
+		key += Mods.parseList().enabled.join(',');
+		#end
+		var completed:Array<String> = [for (week => done in StoryMenuState.weekCompleted) if (done) week];
+		completed.sort(Reflect.compare);
+		return key + '|' + completed.join(',');
+	}
+
+	function loadCachedSongs():Bool
+	{
+		if (cacheKey == null || cachedSongs == null || cacheKey != getCacheKey())
+			return false;
+
+		WeekData.weeksList = cachedWeeksList.copy();
+		WeekData.weeksLoaded.clear();
+		for (name => week in cachedWeeksLoaded)
+			WeekData.weeksLoaded.set(name, week);
+		songs = cachedSongs.copy();
+		return true;
+	}
+
+	function saveCachedSongs()
+	{
+		cacheKey = getCacheKey();
+		cachedSongs = songs.copy();
+		cachedWeeksList = WeekData.weeksList.copy();
+		cachedWeeksLoaded = WeekData.weeksLoaded.copy();
+	}
+
+	function getIcon(index:Int):HealthIcon
+	{
+		var icon:HealthIcon = iconArray[index];
+		if (icon != null)
+			return icon;
+
+		var lastDirectory:String = Mods.currentModDirectory;
+		Mods.currentModDirectory = songs[index].folder;
+		icon = new HealthIcon(songs[index].songCharacter);
+		Mods.currentModDirectory = lastDirectory;
+		icon.sprTracker = grpSongs.members[index];
+		icon.visible = icon.active = false;
+		icon.alpha = index == curSelected ? 1 : 0.6;
+		iconArray[index] = icon;
+		grpIcons.add(icon);
+		return icon;
+	}
 
 	var bg:FlxSprite;
 	var intendedColor:Int;
@@ -59,14 +123,15 @@ class FreeplayState extends MusicBeatState
 		
 		persistentUpdate = true;
 		PlayState.isStoryMode = false;
-		WeekData.reloadWeekFiles(false);
+		var fromCache:Bool = loadCachedSongs();
+		if(!fromCache) WeekData.reloadWeekFiles(false);
 
 		#if DISCORD_ALLOWED
 		// Updating Discord Rich Presence
 		DiscordClient.changePresence("In the Menus", null);
 		#end
 
-		if(WeekData.weeksList.length < 1)
+		if(!fromCache && WeekData.weeksList.length < 1)
 		{
 			FlxTransitionableState.skipNextTransIn = true;
 			persistentUpdate = false;
@@ -76,7 +141,7 @@ class FreeplayState extends MusicBeatState
 			return;
 		}
 
-		for (i in 0...WeekData.weeksList.length)
+		if(!fromCache) for (i in 0...WeekData.weeksList.length)
 		{
 			if(weekIsLocked(WeekData.weeksList[i])) continue;
 
@@ -101,6 +166,7 @@ class FreeplayState extends MusicBeatState
 				addSong(song[0], i, song[1], FlxColor.fromRGB(colors[0], colors[1], colors[2]));
 			}
 		}
+		if(!fromCache) saveCachedSongs();
 		Mods.loadTopMod();
 
 		bg = new FlxSprite().loadGraphic(Paths.image('menuDesat'));
@@ -111,6 +177,9 @@ class FreeplayState extends MusicBeatState
 		grpSongs = new FlxTypedGroup<Alphabet>();
 		add(grpSongs);
 
+		grpIcons = new FlxTypedGroup<HealthIcon>();
+		add(grpIcons);
+
 		for (i in 0...songs.length)
 		{
 			var songText:Alphabet = new Alphabet(90, 320, songs[i].songName, true);
@@ -120,18 +189,8 @@ class FreeplayState extends MusicBeatState
 			songText.scaleX = Math.min(1, 980 / songText.width);
 			songText.snapToPosition();
 
-			Mods.currentModDirectory = songs[i].folder;
-			var icon:HealthIcon = new HealthIcon(songs[i].songCharacter);
-			icon.sprTracker = songText;
-
-			
-			// too laggy with a lot of songs, so i had to recode the logic for it
 			songText.visible = songText.active = songText.isMenuItem = false;
-			icon.visible = icon.active = false;
-
-			// using a FlxGroup is too much fuss!
-			iconArray.push(icon);
-			add(icon);
+			iconArray.push(null);
 
 			// songText.x += 40;
 			// DONT PUT X IN THE FIRST PARAMETER OF new ALPHABET() !!
@@ -192,6 +251,7 @@ class FreeplayState extends MusicBeatState
 
 		#if mobile
 		addMenuControls();
+		backButton.alpha = 0.3;
 		#end
 	}
 
@@ -543,11 +603,11 @@ class FreeplayState extends MusicBeatState
 		{
 			var icon:HealthIcon = iconArray[num];
 			item.alpha = 0.6;
-			icon.alpha = 0.6;
+			if (icon != null) icon.alpha = 0.6;
 			if (item.targetY == curSelected)
 			{
 				item.alpha = 1;
-				icon.alpha = 1;
+				if (icon != null) icon.alpha = 1;
 			}
 		}
 		
@@ -590,7 +650,7 @@ class FreeplayState extends MusicBeatState
 		for (i in _lastVisibles)
 		{
 			grpSongs.members[i].visible = grpSongs.members[i].active = false;
-			iconArray[i].visible = iconArray[i].active = false;
+			if (iconArray[i] != null) iconArray[i].visible = iconArray[i].active = false;
 		}
 		_lastVisibles = [];
 
@@ -603,7 +663,7 @@ class FreeplayState extends MusicBeatState
 			item.x = ((item.targetY - lerpSelected) * item.distancePerItem.x) + item.startPosition.x;
 			item.y = ((item.targetY - lerpSelected) * 1.3 * item.distancePerItem.y) + item.startPosition.y;
 
-			var icon:HealthIcon = iconArray[i];
+			var icon:HealthIcon = getIcon(i);
 			icon.visible = icon.active = true;
 			_lastVisibles.push(i);
 		}

@@ -106,6 +106,7 @@ class MainMenuState extends MusicBeatState
 
 		#if mobile
 		addMenuControls();
+		backButton.y = 20;
 		#end
 
 		#if ACHIEVEMENTS_ALLOWED

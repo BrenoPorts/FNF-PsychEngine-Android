@@ -64,6 +64,7 @@ class MobileOptionsSubState extends BaseOptionsMenu
 		if (selected != StorageUtil.currentType)
 		{
 			StorageUtil.init(selected);
+			states.FreeplayState.clearCache();
 			Mods.pushGlobalMods();
 			Mods.loadTopMod();
 		}

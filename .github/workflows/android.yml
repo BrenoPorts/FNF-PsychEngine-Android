@@ -137,6 +137,15 @@ jobs:
           haxelib run lime config JAVA_HOME "$JAVA_HOME"
           haxelib run lime config ANDROID_SETUP true
 
+      - name: Use bundled Lua
+        run: |
+          LUA="$(haxelib libpath linc_luajit | head -n 1 | tr -d '\r')"
+          LUA="${LUA%/}/lib/lua/lib/Android"
+          mkdir -p "$LUA"
+          find "$LUA" -maxdepth 1 -name '*.a' -print | while read -r LIB; do
+            printf '!<arch>\n' > "$LIB"
+          done
+
       - name: Setup Rust
         if: github.event.inputs.optimize-assets != 'false'
         uses: dtolnay/rust-toolchain@stable

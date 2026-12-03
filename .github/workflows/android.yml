@@ -19,7 +19,7 @@ on:
         default: final
       optimize-assets:
         type: boolean
-        description: Run the Python + Rust asset optimizer
+        description: Run the Python + Rust asset optimizer (images, data, audio and video)
         default: true
       clean-caches:
         type: boolean
@@ -65,7 +65,7 @@ jobs:
         run: |
           echo "libs=$(sed -n '/Install haxelibs/,/List haxelibs/p' .github/workflows/android.yml | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
           echo "project=$(cat Project.xml | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
-          echo "optimizer=$(cat tools/optimizer/core/Cargo.lock tools/optimizer/core/src/*.rs tools/optimizer/config.json | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
+          echo "optimizer=$(cat tools/optimizer/core/Cargo.lock tools/optimizer/core/src/*.rs tools/optimizer/*.py tools/optimizer/config.json | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
           echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
 
       - name: Setup Java
@@ -156,6 +156,15 @@ jobs:
         with:
           workspaces: tools/optimizer/core -> target
           shared-key: funkin-optimizer
+
+      - name: Setup ffmpeg
+        if: github.event.inputs.optimize-assets != 'false'
+        run: |
+          if ! command -v ffmpeg > /dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg > /dev/null
+          fi
+          ffmpeg -hide_banner -encoders | grep -E 'libvorbis|libx264'
 
       - name: Build optimizer core
         if: github.event.inputs.optimize-assets != 'false'

@@ -77,6 +77,7 @@ import states.TitleState;
 	public var discordRPC:Bool = true;
 	public var loadingScreen:Bool = true;
 	public var language:String = 'en-US';
+	public var fpsRework:Bool = false;
 	public var invisibleHitbox:Bool = false;
 	public var invisiblePauseButton:Bool = false;
 	public var storageType:String = 'Data';
@@ -157,6 +158,36 @@ class ClientPrefs {
 		defaultButtons = gamepadBinds.copy();
 	}
 
+	public static function getTargetFramerate():Int
+	{
+		if(data.fpsRework)
+		{
+			var refreshRate:Int = 0;
+			try { refreshRate = FlxG.stage.application.window.displayMode.refreshRate; } catch(e:Dynamic) {}
+			if(refreshRate > 0) return Std.int(FlxMath.bound(refreshRate, 60, 240));
+		}
+		return data.framerate;
+	}
+
+	public static function updateFramerate()
+	{
+		var framerate:Int = getTargetFramerate();
+		if(framerate > FlxG.drawFramerate)
+		{
+			FlxG.updateFramerate = framerate;
+			FlxG.drawFramerate = framerate;
+		}
+		else
+		{
+			FlxG.drawFramerate = framerate;
+			FlxG.updateFramerate = framerate;
+		}
+
+		FlxG.fixedTimestep = false;
+		FlxG.maxElapsed = data.fpsRework ? 1 / 30 : 0.1;
+		if(FlxG.game != null) FlxG.game.focusLostFramerate = data.fpsRework ? 30 : 60;
+	}
+
 	public static function saveSettings() {
 		for (key in Reflect.fields(data))
 			Reflect.setField(FlxG.save.data, key, Reflect.field(data, key));
@@ -192,16 +223,7 @@ class ClientPrefs {
 		}
 		#end
 
-		if(data.framerate > FlxG.drawFramerate)
-		{
-			FlxG.updateFramerate = data.framerate;
-			FlxG.drawFramerate = data.framerate;
-		}
-		else
-		{
-			FlxG.drawFramerate = data.framerate;
-			FlxG.updateFramerate = data.framerate;
-		}
+		updateFramerate();
 
 		if(FlxG.save.data.gameplaySettings != null)
 		{

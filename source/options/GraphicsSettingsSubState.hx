@@ -58,6 +58,13 @@ class GraphicsSettingsSubState extends BaseOptionsMenu
 		option.defaultValue = Std.int(FlxMath.bound(refreshRate, option.minValue, option.maxValue));
 		option.displayFormat = '%v FPS';
 		option.onChange = onChangeFramerate;
+
+		var option:Option = new Option('FPS Rework',
+			'If checked, the game matches the refresh rate of your screen and keeps frame pacing smooth after lag spikes.',
+			'fpsRework',
+			BOOL);
+		addOption(option);
+		option.onChange = onChangeFramerate;
 		#end
 
 		super();
@@ -76,18 +83,7 @@ class GraphicsSettingsSubState extends BaseOptionsMenu
 	}
 
 	function onChangeFramerate()
-	{
-		if(ClientPrefs.data.framerate > FlxG.drawFramerate)
-		{
-			FlxG.updateFramerate = ClientPrefs.data.framerate;
-			FlxG.drawFramerate = ClientPrefs.data.framerate;
-		}
-		else
-		{
-			FlxG.drawFramerate = ClientPrefs.data.framerate;
-			FlxG.updateFramerate = ClientPrefs.data.framerate;
-		}
-	}
+		ClientPrefs.updateFramerate();
 
 	override function changeSelection(change:Int = 0)
 	{

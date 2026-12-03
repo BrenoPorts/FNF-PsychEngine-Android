@@ -15,7 +15,7 @@ pub fn key(kind: Kind, settings: &Settings, input: &[u8]) -> String {
     hasher.update(ENGINE_VERSION.as_bytes());
     hasher.update(kind.tag().as_bytes());
     if kind == Kind::Png {
-        hasher.update(&[settings.png_level, settings.png_strip as u8]);
+        hasher.update(&[settings.png_level, settings.png_strip as u8, settings.png_alpha as u8]);
     }
     hasher.update(input);
     hasher.finalize().to_hex().to_string()

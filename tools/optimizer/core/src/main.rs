@@ -37,6 +37,8 @@ pub struct Settings {
     pub png_level: u8,
     #[serde(default = "default_true")]
     pub png_strip: bool,
+    #[serde(default = "default_true")]
+    pub png_alpha: bool,
     #[serde(default)]
     pub write: bool,
 }

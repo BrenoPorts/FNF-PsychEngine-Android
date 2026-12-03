@@ -10,6 +10,7 @@ pub fn optimize(input: &[u8], settings: &Settings) -> Result<Option<Vec<u8>>, St
         StripChunks::None
     };
     options.fix_errors = false;
+    options.optimize_alpha = settings.png_alpha;
 
     match oxipng::optimize_from_memory(input, &options) {
         Ok(bytes) => Ok(Some(bytes)),

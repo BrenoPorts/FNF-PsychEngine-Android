@@ -26,3 +26,4 @@ art/build_html.bat
 art/build_html-debug.bat
 .cache/
 tools/optimizer/core/target/
+__pycache__/

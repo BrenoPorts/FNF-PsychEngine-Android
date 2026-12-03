@@ -10,18 +10,23 @@ import tempfile
 import time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import media
+
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent.parent
 CORE_DIR = SCRIPT_DIR / "core"
 BINARY_NAME = "funkin-optimizer.exe" if os.name == "nt" else "funkin-optimizer"
-EXTENSIONS = {".png": "png", ".json": "json", ".xml": "xml"}
-ALL_KINDS = ("png", "json", "xml")
+CORE_KINDS = ("png", "json", "xml")
+EXTENSIONS = {".png": "png", ".json": "json", ".xml": "xml", **media.MEDIA_EXTENSIONS}
+ALL_KINDS = CORE_KINDS + media.MEDIA_KINDS
 
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Optimize Funkin' assets and mods with the Rust core.")
     parser.add_argument("--config", type=Path, default=SCRIPT_DIR / "config.json")
-    parser.add_argument("--target", action="append", default=[], help="PATH or PATH:kind,kind (png, json, xml)")
+    parser.add_argument("--target", action="append", default=[], help="PATH or PATH:kind,kind (png, json, xml, ogg, mp4)")
     parser.add_argument("--only-targets", action="store_true", help="Ignore the targets from the config file")
     parser.add_argument("--cache", type=Path, default=None)
     parser.add_argument("--no-cache", action="store_true")
@@ -31,6 +36,7 @@ def parse_args():
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--no-build", action="store_true")
     parser.add_argument("--python-only", action="store_true")
+    parser.add_argument("--no-media", action="store_true", help="Skip the ffmpeg audio and video stage")
     return parser.parse_args()
 
 
@@ -226,6 +232,22 @@ def run_python(jobs, settings):
     return report, 1 if totals["failed"] else 0
 
 
+def merge_reports(reports):
+    totals = {"files": 0, "optimized": 0, "cached": 0, "unchanged": 0, "skipped": 0, "failed": 0, "before": 0, "after": 0}
+    files = []
+    for report in reports:
+        files += report["files"]
+        for key in totals:
+            totals[key] += report["totals"].get(key, 0)
+    return {
+        "engine": "+".join(report["engine"] for report in reports),
+        "elapsed_ms": sum(report["elapsed_ms"] for report in reports),
+        "threads": max(report["threads"] for report in reports),
+        "totals": totals,
+        "files": files,
+    }
+
+
 def human(size):
     value = float(size)
     for unit in ("B", "KB", "MB", "GB"):
@@ -295,20 +317,40 @@ def main():
     settings = {
         "png_level": max(0, min(6, level)),
         "png_strip": bool(config.get("png_strip", True)),
+        "png_alpha": bool(config.get("png_alpha", True)),
         "write": not args.dry_run,
     }
+
+    core_jobs = [job for job in jobs if job["kind"] in CORE_KINDS]
+    media_jobs = [] if args.no_media else [job for job in jobs if job["kind"] in media.MEDIA_KINDS]
+    if media_jobs and not media.available():
+        print("ffmpeg not found, skipping audio and video")
+        media_jobs = []
 
     cache = None
     if not args.no_cache:
         cache = args.cache or Path(os.environ.get("FUNKIN_OPTIMIZER_CACHE", "") or (REPO_ROOT / config.get("cache", ".cache/funkin-optimizer")))
         cache = cache.resolve()
 
-    binary = None if args.python_only else find_binary(not args.no_build)
-    print(f"optimizing {len(jobs)} files from {', '.join(target['path'] for target in targets)}")
-    if binary is not None:
-        report, code = run_rust(binary, jobs, settings, cache, args.threads)
-    else:
-        report, code = run_python(jobs, settings)
+    print(f"optimizing {len(core_jobs) + len(media_jobs)} files from {', '.join(target['path'] for target in targets)}")
+    reports = []
+    code = 0
+    if core_jobs:
+        binary = None if args.python_only else find_binary(not args.no_build)
+        if binary is not None:
+            core_report, core_code = run_rust(binary, core_jobs, settings, cache, args.threads)
+        else:
+            core_report, core_code = run_python(core_jobs, settings)
+        reports.append(core_report)
+        code = max(code, core_code)
+    if media_jobs:
+        media_report, media_code = media.run(REPO_ROOT, media_jobs, config, cache, args.threads, settings["write"])
+        reports.append(media_report)
+        code = max(code, media_code)
+    if not reports:
+        print("nothing to optimize")
+        return 0
+    report = merge_reports(reports)
 
     summarize(report, args.dry_run)
 

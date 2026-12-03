@@ -159,6 +159,9 @@ class Main extends Sprite
 		}
 
 		#if mobile
+		FlxG.signals.gameResized.add(function(w, h) updateFPSPosition());
+		FlxG.signals.postGameStart.addOnce(updateFPSPosition);
+		updateFPSPosition();
 		MobileInput.init();
 		FlxG.android.preventDefaultKeys = [BACK];
 		androidmanager.view.Window.keepScreenOn = true;
@@ -200,6 +203,19 @@ class Main extends Sprite
 			resetSpriteCache(FlxG.game);
 		});
 	}
+
+	#if mobile
+	static function updateFPSPosition():Void
+	{
+		if (fpsVar == null || FlxG.game == null || FlxG.scaleMode == null)
+			return;
+
+		var scale:Float = Math.max(1, Math.min(FlxG.scaleMode.scale.x, FlxG.scaleMode.scale.y));
+		fpsVar.scaleX = fpsVar.scaleY = scale;
+		fpsVar.x = FlxG.game.x + 10 * scale;
+		fpsVar.y = FlxG.game.y + 3 * scale;
+	}
+	#end
 
 	static function resetSpriteCache(sprite:Sprite):Void {
 		@:privateAccess {

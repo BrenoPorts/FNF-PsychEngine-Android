@@ -69,8 +69,8 @@ class MusicBeatState extends FlxState
 		return backButton;
 	}
 
-	public function enableSwipe():Void
-		MobileInput.addSwipeState(this);
+	public function enableSwipe(invertVertical:Bool = false):Void
+		MobileInput.addSwipeState(this, invertVertical);
 
 	public function addMenuControls():Void
 	{

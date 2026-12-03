@@ -251,6 +251,7 @@ class FreeplayState extends MusicBeatState
 
 		#if mobile
 		addMenuControls();
+		enableSwipe(true);
 		backButton.alpha = 0.3;
 		#end
 	}

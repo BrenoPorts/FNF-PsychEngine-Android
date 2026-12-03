@@ -10,6 +10,7 @@ class MobileInput
 	static var buttons:Array<TouchButton> = [];
 	static var blockers:Array<FlxSprite> = [];
 	static var swipeStates:Array<FlxState> = [];
+	static var invertedStates:Array<FlxState> = [];
 	static var injected:Map<String, Int> = new Map<String, Int>();
 	static var frame:Int = 0;
 	static var initialized:Bool = false;
@@ -54,14 +55,20 @@ class MobileInput
 	public static function removeBlocker(sprite:FlxSprite):Void
 		blockers.remove(sprite);
 
-	public static function addSwipeState(state:FlxState):Void
+	public static function addSwipeState(state:FlxState, invertVertical:Bool = false):Void
 	{
 		if (!swipeStates.contains(state))
 			swipeStates.push(state);
+		invertedStates.remove(state);
+		if (invertVertical)
+			invertedStates.push(state);
 	}
 
 	public static function removeSwipeState(state:FlxState):Void
+	{
 		swipeStates.remove(state);
+		invertedStates.remove(state);
+	}
 
 	public static function inject(key:String):Void
 		injected.set(key, frame + 1);
@@ -96,10 +103,11 @@ class MobileInput
 
 			if (swipeStates.contains(top))
 			{
+				var inverted:Bool = invertedStates.contains(top);
 				var swiped:Bool = switch (key)
 				{
-					case 'ui_up': TouchUtil.swipe(SwipeDirection.DOWN);
-					case 'ui_down': TouchUtil.swipe(SwipeDirection.UP);
+					case 'ui_up': TouchUtil.swipe(inverted ? SwipeDirection.UP : SwipeDirection.DOWN);
+					case 'ui_down': TouchUtil.swipe(inverted ? SwipeDirection.DOWN : SwipeDirection.UP);
 					case 'ui_left': TouchUtil.swipe(SwipeDirection.RIGHT);
 					case 'ui_right': TouchUtil.swipe(SwipeDirection.LEFT);
 					default: false;

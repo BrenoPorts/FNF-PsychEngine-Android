@@ -48,19 +48,23 @@ class MobileControls
 		return hitbox;
 	}
 
-	public static function handleList(owner:FlxState, items:Array<FlxBasic>, selected:Int, change:Int->Void, selectedControl:String = 'accept'):Bool
+	public static function tappedIndex(owner:FlxState, items:Array<FlxBasic>):Int
 	{
 		if (owner != MobileInput.topState())
-			return false;
+			return -1;
+		return TouchUtil.tappedIndex(items, TouchUtil.getStateCamera(owner));
+	}
 
-		var index:Int = TouchUtil.tappedIndex(items, TouchUtil.getStateCamera(owner));
+	public static function handleList(owner:FlxState, items:Array<FlxBasic>, selected:Int, change:Int->Void, selectedControl:String = 'accept', confirmOnTap:Bool = false):Bool
+	{
+		var index:Int = tappedIndex(owner, items);
 		if (index == -1)
 			return false;
 
-		if (index == selected)
-			MobileInput.inject(selectedControl);
-		else
+		if (index != selected)
 			change(index - selected);
+		if (index == selected || confirmOnTap)
+			MobileInput.inject(selectedControl);
 		return true;
 	}
 

@@ -105,7 +105,7 @@ class OptionsState extends MusicBeatState
 			changeSelection(1);
 
 		#if mobile
-		MobileControls.handleList(this, cast grpOptions.members, curSelected, changeSelection);
+		MobileControls.handleList(this, cast grpOptions.members, curSelected, changeSelection, 'accept', true);
 		#end
 
 		if (controls.BACK)

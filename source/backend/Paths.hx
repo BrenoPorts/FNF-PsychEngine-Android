@@ -245,7 +245,7 @@ class Paths
 			var file:String = getPath(key, IMAGE, parentFolder, true);
 			#if MODS_ALLOWED
 			if (sys.FileSystem.exists(file))
-				bitmap = BitmapData.fromFile(file);
+				bitmap = BitmapData.fromFile(#if mobile FileSystem.nativePath(file) #else file #end);
 			else #end if (OpenFlAssets.exists(file, IMAGE))
 				bitmap = OpenFlAssets.getBitmapData(file);
 
@@ -295,7 +295,7 @@ class Paths
 		var folderKey:String = Language.getFileTranslation('fonts/$key');
 		#if MODS_ALLOWED
 		var file:String = modFolders(folderKey);
-		if(FileSystem.exists(file)) return file;
+		if(FileSystem.exists(file)) return #if mobile FileSystem.nativePath(file) #else file #end;
 		#end
 		return 'assets/$folderKey';
 	}
@@ -430,7 +430,7 @@ class Paths
 		{
 			#if sys
 			if(sys.FileSystem.exists(file))
-				currentTrackedSounds.set(file, Sound.fromFile(file));
+				currentTrackedSounds.set(file, Sound.fromFile(#if mobile FileSystem.nativePath(file) #else file #end));
 			else
 			#end
 			if(OpenFlAssets.exists(file, SOUND))

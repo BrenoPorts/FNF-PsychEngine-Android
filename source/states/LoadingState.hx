@@ -775,7 +775,7 @@ class LoadingState extends MusicBeatState
 		{
 			if (#if sys FileSystem.exists(file) || #end OpenFlAssets.exists(file, SOUND))
 			{
-				var sound:Sound = #if sys sys.FileSystem.exists(file) ? Sound.fromFile(file) : #end OpenFlAssets.getSound(file, false);
+				var sound:Sound = #if sys sys.FileSystem.exists(file) ? Sound.fromFile(#if mobile FileSystem.nativePath(file) #else file #end) : #end OpenFlAssets.getSound(file, false);
 				mutex.acquire();
 				Paths.currentTrackedSounds.set(file, sound);
 				mutex.release();
@@ -807,7 +807,7 @@ class LoadingState extends MusicBeatState
 				var file:String = Paths.getPath(requestKey, IMAGE);
 				if (#if sys FileSystem.exists(file) || #end OpenFlAssets.exists(file, IMAGE))
 				{
-					var bitmap:BitmapData = #if sys sys.FileSystem.exists(file) ? BitmapData.fromFile(file) : #end OpenFlAssets.getBitmapData(file, false);
+					var bitmap:BitmapData = #if sys sys.FileSystem.exists(file) ? BitmapData.fromFile(#if mobile FileSystem.nativePath(file) #else file #end) : #end OpenFlAssets.getBitmapData(file, false);
 
 					mutex.acquire();
 					requestedBitmaps.set(file, bitmap);

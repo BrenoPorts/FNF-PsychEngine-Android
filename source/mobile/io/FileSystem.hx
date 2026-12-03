@@ -81,6 +81,13 @@ class FileSystem
 		return key.length > 0 && directories.exists(key);
 	}
 
+	public static function nativePath(path:String):String
+	{
+		if (path == null || path.startsWith('/'))
+			return path;
+		return haxe.io.Path.join([Sys.getCwd(), normalize(path)]);
+	}
+
 	public static function exists(path:String):Bool
 	{
 		return sys.FileSystem.exists(path) || assetExists(path);

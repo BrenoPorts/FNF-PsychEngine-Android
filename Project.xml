@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <project>
-	<app title="FNF: Psych Engine" file="PsychEngine" packageName="com.psychengine.breno" package="com.psychengine.breno" main="Main" version="1.0.4" company="ShadowMario" />
+	<app title="FNF: Mod36" file="PsychEngine" packageName="com.mod36.breno" package="com.mod36.breno" main="Main" version="1.0.4" company="ShadowMario" />
 
 	<app preloader="flixel.system.FlxPreloader" />
 

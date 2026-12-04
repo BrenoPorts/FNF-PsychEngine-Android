@@ -2,14 +2,14 @@ name: Android Build
 
 on:
   push:
-    branches: [main]
+    branches: [apk-only]
     paths-ignore:
       - '**.md'
       - 'docs/**'
       - '.github/ISSUE_TEMPLATE/**'
       - '.github/PULL_REQUEST_TEMPLATE/**'
   pull_request:
-    branches: [main]
+    branches: [apk-only]
   workflow_dispatch:
     inputs:
       build-type:
@@ -282,9 +282,9 @@ jobs:
           COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           SHORT_SHA="${GITHUB_SHA::7}"
-          echo "tag=build-${GITHUB_RUN_NUMBER}-${SHORT_SHA}" >> "$GITHUB_OUTPUT"
-          echo "name=Build #${GITHUB_RUN_NUMBER} (${SHORT_SHA})" >> "$GITHUB_OUTPUT"
-          mv dist/PsychEngine.apk "dist/PsychEngine-${SHORT_SHA}.apk"
+          echo "tag=apk-only-build-${GITHUB_RUN_NUMBER}-${SHORT_SHA}" >> "$GITHUB_OUTPUT"
+          echo "name=APK Only Build #${GITHUB_RUN_NUMBER} (${SHORT_SHA})" >> "$GITHUB_OUTPUT"
+          mv dist/PsychEngine.apk "dist/PsychEngine-apk-only-${SHORT_SHA}.apk"
           {
             echo "Automatic pre-release for commit [\`${SHORT_SHA}\`](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA})."
             echo

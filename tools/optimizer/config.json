@@ -12,6 +12,16 @@
         "ogg",
         "mp4"
       ]
+    },
+    {
+      "path": "example_mods",
+      "kinds": [
+        "png",
+        "json",
+        "xml",
+        "ogg",
+        "mp4"
+      ]
     }
   ],
   "exclude": [

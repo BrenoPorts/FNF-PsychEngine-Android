@@ -39,8 +39,6 @@ class FileSystem
 			for (id in Assets.list())
 			{
 				var asset:String = normalize(id);
-				if (asset.startsWith('mods/'))
-					continue;
 				builtFiles.set(asset, true);
 				var parent:String = '';
 				for (part in asset.split('/'))

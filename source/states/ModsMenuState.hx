@@ -868,7 +868,12 @@ class ModItem extends FlxSpriteGroup
 		}
 		
 		var bmp:BitmapData = null;
-		if (FileSystem.exists(file)) bmp = BitmapData.fromFile(#if mobile FileSystem.nativePath(file) #else file #end);
+		#if mobile
+		if (sys.FileSystem.exists(file)) bmp = BitmapData.fromFile(FileSystem.nativePath(file));
+		else if (openfl.utils.Assets.exists(file, IMAGE)) bmp = openfl.utils.Assets.getBitmapData(file);
+		#else
+		if (FileSystem.exists(file)) bmp = BitmapData.fromFile(file);
+		#end
 		else isPixel = false;
 
 		if(FileSystem.exists(file))

@@ -295,7 +295,7 @@ class Paths
 		var folderKey:String = Language.getFileTranslation('fonts/$key');
 		#if MODS_ALLOWED
 		var file:String = modFolders(folderKey);
-		if(FileSystem.exists(file)) return #if mobile FileSystem.nativePath(file) #else file #end;
+		if(FileSystem.exists(file)) return #if mobile sys.FileSystem.exists(file) ? FileSystem.nativePath(file) : file #else file #end;
 		#end
 		return 'assets/$folderKey';
 	}

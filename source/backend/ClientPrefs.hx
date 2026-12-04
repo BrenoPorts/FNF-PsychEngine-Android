@@ -80,7 +80,6 @@ import states.TitleState;
 	public var fpsRework:Bool = false;
 	public var invisibleHitbox:Bool = false;
 	public var invisiblePauseButton:Bool = false;
-	public var storageType:String = 'Data';
 }
 
 class ClientPrefs {

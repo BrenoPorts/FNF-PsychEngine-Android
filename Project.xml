@@ -66,11 +66,6 @@
 	<haxelib name="hscript-iris" if="HSCRIPT_ALLOWED" />
 	<haxelib name="hxvlc" if="VIDEOS_ALLOWED" />
 
-	<config:android permission="android.permission.READ_EXTERNAL_STORAGE" />
-	<config:android permission="android.permission.WRITE_EXTERNAL_STORAGE" />
-	<config:android permission="android.permission.MANAGE_EXTERNAL_STORAGE" />
-	<config:android permission="android.permission.MANAGE_MEDIA" />
-
 	<haxedef name="HXVLC_NO_SHARE_DIRECTORY" if="VIDEOS_ALLOWED" />
 	<haxedef name="hscriptPos" if="HSCRIPT_ALLOWED" />
 

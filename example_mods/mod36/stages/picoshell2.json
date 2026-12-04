@@ -1,0 +1,185 @@
+{
+	"camera_boyfriend": [
+		0,
+		0
+	],
+	"preload": {
+		"images/stageback": 3,
+		"images/stagefront": 3,
+		"images/stagecurtains": 2,
+		"images/stage_light": 2
+	},
+	"_editorMeta": {
+		"boyfriend": "bf",
+		"dad": "niat",
+		"gf": "gf"
+	},
+	"boyfriend": [
+		806,
+		31
+	],
+	"stageUI": "",
+	"girlfriend": [
+		789,
+		81
+	],
+	"defaultZoom": 0.85,
+	"objects": [
+		{
+			"x": -1286,
+			"y": -147,
+			"scale": [
+				3.15,
+				1.65
+			],
+			"image": "picoshell/cielogiro",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite4",
+			"firstAnimation": "spin",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"animations": [
+				{
+					"offsets": null,
+					"indices": [],
+					"fps": 24,
+					"anim": "spin",
+					"loop": true,
+					"name": "spin"
+				}
+			],
+			"type": "animatedSprite"
+		},
+		{
+			"x": 449,
+			"y": 325,
+			"scale": [
+				0.55,
+				0.55
+			],
+			"image": "picoshell/vortex",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite5",
+			"firstAnimation": "spin",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1.3,
+				1.3
+			],
+			"alpha": 1,
+			"animations": [
+				{
+					"offsets": null,
+					"indices": [],
+					"fps": 40,
+					"anim": "spin",
+					"loop": true,
+					"name": "spin"
+				}
+			],
+			"type": "animatedSprite"
+		},
+		{
+			"x": 210,
+			"y": 174,
+			"scale": [
+				0.6,
+				0.6
+			],
+			"image": "picoshell/45_sin_titulo_20261128182923",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite2",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1.2,
+				1.2
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": -163,
+			"y": -30,
+			"scale": [
+				1,
+				1
+			],
+			"image": "picoshell/45_sin_titulo_20261128182925",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite3",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": -298,
+			"y": -112,
+			"scale": [
+				1.3,
+				1.3
+			],
+			"image": "picoshell/45_sin_titulo_20261128182927",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_girlfriend": [
+		-450,
+		0
+	],
+	"opponent": [
+		-16,
+		80
+	],
+	"directory": "week1",
+	"camera_speed": 2.5,
+	"hide_girlfriend": false,
+	"camera_opponent": [
+		0,
+		0
+	]
+}

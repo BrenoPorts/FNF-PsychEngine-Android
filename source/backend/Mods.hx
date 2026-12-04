@@ -153,6 +153,7 @@ class Mods
 		return null;
 	}
 
+	public static final forcedGlobalMods:Array<String> = ['mod36'];
 	public static var updatedOnState:Bool = false;
 	inline public static function parseList():ModsList {
 		if(!updatedOnState) updateModList();
@@ -174,6 +175,13 @@ class Mods
 			}
 		} catch(e) {
 			trace(e);
+		}
+
+		for (mod in forcedGlobalMods)
+		{
+			if (!list.all.contains(mod)) continue;
+			list.disabled.remove(mod);
+			if (!list.enabled.contains(mod)) list.enabled.unshift(mod);
 		}
 		#end
 		return list;

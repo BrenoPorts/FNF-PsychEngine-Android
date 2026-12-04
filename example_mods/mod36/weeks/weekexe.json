@@ -1,0 +1,36 @@
+{
+	"storyName": "Your New Week",
+	"difficulties": "36",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"song342",
+			"javier",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"picoerectfanmade",
+			"javier",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "Custom Week"
+}

@@ -29,6 +29,7 @@
     "**/.github/**",
     "assets/fonts/**",
     "assets/exclude/**",
+    "assets/base_game/**",
     "**/*.fopt-tmp"
   ],
   "png_alpha": true,

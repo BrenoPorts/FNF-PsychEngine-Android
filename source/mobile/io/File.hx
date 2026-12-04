@@ -7,11 +7,21 @@ import sys.io.FileOutput;
 
 class File
 {
+	static function fromZip(path:String):Bool
+	{
+		if (sys.FileSystem.exists(path))
+			return false;
+		FileSystem.buildIndex();
+		return ZipMods.exists(path);
+	}
+
 	static function fromAssets(path:String):Bool
 		return !sys.FileSystem.exists(path) && FileSystem.isAssetFile(path);
 
 	public static function getContent(path:String):String
 	{
+		if (fromZip(path))
+			return ZipMods.getBytes(path).toString();
 		if (fromAssets(path))
 			return Assets.getText(FileSystem.normalize(path));
 		return sys.io.File.getContent(path);
@@ -19,6 +29,8 @@ class File
 
 	public static function getBytes(path:String):Bytes
 	{
+		if (fromZip(path))
+			return ZipMods.getBytes(path);
 		if (fromAssets(path))
 			return Assets.getBytes(FileSystem.normalize(path));
 		return sys.io.File.getBytes(path);

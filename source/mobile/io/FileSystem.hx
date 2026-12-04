@@ -36,9 +36,8 @@ class FileSystem
 		{
 			var builtFiles:Map<String, Bool> = new Map<String, Bool>();
 			var builtDirectories:Map<String, Map<String, Bool>> = new Map<String, Map<String, Bool>>();
-			for (id in Assets.list())
+			function register(asset:String)
 			{
-				var asset:String = normalize(id);
 				builtFiles.set(asset, true);
 				var parent:String = '';
 				for (part in asset.split('/'))
@@ -53,6 +52,15 @@ class FileSystem
 					parent = parent.length == 0 ? part : parent + '/' + part;
 				}
 			}
+			for (id in Assets.list())
+			{
+				var asset:String = normalize(id);
+				var parts:Array<String> = asset.split('/');
+				if (parts.length == 2 && parts[0] == 'mods' && asset.toLowerCase().endsWith('.zip'))
+					continue;
+				register(asset);
+			}
+			ZipMods.load(register);
 			directories = builtDirectories;
 			files = builtFiles;
 		}

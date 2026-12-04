@@ -14,7 +14,6 @@
 	<define name="SHOW_LOADING_SCREEN" />
 	<define name="PSYCH_WATERMARKS" />
 	<define name="TITLE_SCREEN_EASTER_EGG" />
-	<define name="BASE_GAME_FILES" />
 	<define name="VIDEOS_ALLOWED" />
 	<define name="CRASH_HANDLER" />
 

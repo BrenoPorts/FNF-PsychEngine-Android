@@ -243,11 +243,15 @@ class Paths
 		if (bitmap == null)
 		{
 			var file:String = getPath(key, IMAGE, parentFolder, true);
+			#if mobile
+			bitmap = mobile.io.NativeAssets.getBitmap(file);
+			#else
 			#if MODS_ALLOWED
 			if (sys.FileSystem.exists(file))
-				bitmap = BitmapData.fromFile(#if mobile FileSystem.nativePath(file) #else file #end);
+				bitmap = BitmapData.fromFile(file);
 			else #end if (OpenFlAssets.exists(file, IMAGE))
 				bitmap = OpenFlAssets.getBitmapData(file);
+			#end
 
 			if (bitmap == null)
 			{
@@ -295,7 +299,7 @@ class Paths
 		var folderKey:String = Language.getFileTranslation('fonts/$key');
 		#if MODS_ALLOWED
 		var file:String = modFolders(folderKey);
-		if(FileSystem.exists(file)) return #if mobile sys.FileSystem.exists(file) ? FileSystem.nativePath(file) : file #else file #end;
+		if(FileSystem.exists(file)) return #if mobile mobile.io.NativeAssets.getFont(file) #else file #end;
 		#end
 		return 'assets/$folderKey';
 	}
@@ -428,13 +432,19 @@ class Paths
 		//trace('precaching sound: $file');
 		if(!currentTrackedSounds.exists(file))
 		{
+			#if mobile
+			var sound:Sound = mobile.io.NativeAssets.getSound(file);
+			if(sound != null)
+				currentTrackedSounds.set(file, sound);
+			#else
 			#if sys
 			if(sys.FileSystem.exists(file))
-				currentTrackedSounds.set(file, Sound.fromFile(#if mobile FileSystem.nativePath(file) #else file #end));
+				currentTrackedSounds.set(file, Sound.fromFile(file));
 			else
 			#end
 			if(OpenFlAssets.exists(file, SOUND))
 				currentTrackedSounds.set(file, OpenFlAssets.getSound(file));
+			#end
 			else if(beepOnNull)
 			{
 				trace('SOUND NOT FOUND: $key, PATH: $path');

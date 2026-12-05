@@ -1,0 +1,135 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-2,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "BFLeft0"
+		},
+		{
+			"offsets": [
+				-5,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "BFRight0"
+		},
+		{
+			"offsets": [
+				-8,
+				23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "BFUp0"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "BFIldle"
+		},
+		{
+			"offsets": [
+				-4,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle-alt",
+			"indices": [],
+			"name": "BFIdleALT"
+		},
+		{
+			"offsets": [
+				86,
+				13
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "BFLeftALT"
+		},
+		{
+			"offsets": [
+				-10,
+				-4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "BFRightALT"
+		},
+		{
+			"offsets": [
+				60,
+				160
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "BFUpALT"
+		},
+		{
+			"offsets": [
+				25,
+				-100
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "BFDownALT"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				2,
+				-15
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "BFDown0",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Act_4_secondperspective",
+	"position": [
+		200,
+		440
+	],
+	"healthicon": "bf4",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		100,
+		-210
+	],
+	"sing_duration": 4,
+	"scale": 4,
+	"_editor_isPlayer": true
+}

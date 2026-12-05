@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="MM_Menu_Assets_FINAL.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="options basic0000" x="1252" y="0" width="423" height="162"/>
+	<SubTexture name="options white0000" x="0" y="314" width="423" height="162"/>
+	<SubTexture name="options white0001" x="0" y="314" width="423" height="162"/>
+	<SubTexture name="options white0002" x="433" y="314" width="423" height="162"/>
+	<SubTexture name="options white0003" x="433" y="314" width="423" height="162"/>
+	<SubTexture name="options white0004" x="433" y="314" width="423" height="162"/>
+	<SubTexture name="options white0005" x="433" y="314" width="423" height="162"/>
+	<SubTexture name="options white0006" x="866" y="314" width="423" height="162"/>
+	<SubTexture name="options white0007" x="866" y="314" width="423" height="162"/>
+
+	<SubTexture name="options idle0000" x="1252" y="0" width="423" height="162" frameX = "-100" frameY = "-80" frameWidth = "423" frameHeight = "162"/>
+	<SubTexture name="options selected0000" x="0" y="314" width="423" height="162" frameX = "-100" frameY = "-80" frameWidth = "423" frameHeight = "162"/>
+	<SubTexture name="options selected0001" x="0" y="314" width="423" height="162" frameX = "-100" frameY = "-80" frameWidth = "423" frameHeight = "162"/>
+	<SubTexture name="options selected0002" x="433" y="314" width="423" height="162" frameX = "-100" frameY = "-80" frameWidth = "423" frameHeight = "162"/>
+	<SubTexture name="options selected0003" x="433" y="314" width="423" height="162" frameX = "-100" frameY = "-80" frameWidth = "423" frameHeight = "162"/>
+	<SubTexture name="options selected0004" x="433" y="314" width="423" height="162" frameX = "-100" frameY = "-80" frameWidth = "423" frameHeight = "162"/>
+	<SubTexture name="options selected0005" x="433" y="314" width="423" height="162" frameX = "-100" frameY = "-80" frameWidth = "423" frameHeight = "162"/>
+	<SubTexture name="options selected0006" x="866" y="314" width="423" height="162" frameX = "-100" frameY = "-80" frameWidth = "423" frameHeight = "162"/>
+	<SubTexture name="options selected0007" x="866" y="314" width="423" height="162" frameX = "-100" frameY = "-80" frameWidth = "423" frameHeight = "162"/>
+</TextureAtlas>

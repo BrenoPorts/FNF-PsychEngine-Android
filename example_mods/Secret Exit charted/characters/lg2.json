@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "LG Idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-107,
+				-24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "LG Down"
+		},
+		{
+			"offsets": [
+				-151,
+				-31
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "LG Right"
+		},
+		{
+			"offsets": [
+				17,
+				-42
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "LG Left"
+		},
+		{
+			"offsets": [
+				-104,
+				74
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "LG Up"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/LG_Sprites",
+	"position": [
+		160,
+		330
+	],
+	"healthicon": "LG",
+	"flip_x": false,
+	"healthbar_colors": [
+		34,
+		78,
+		55
+	],
+	"camera_position": [
+		-280,
+		-340
+	],
+	"sing_duration": 4,
+	"scale": 2.4,
+	"_editor_isPlayer": false
+}

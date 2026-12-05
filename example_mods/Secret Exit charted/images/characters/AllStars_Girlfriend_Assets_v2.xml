@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="AllStars_Girlfriend_Assets_v2.png">
+<SubTexture name="GFDown0000" x="0" y="0" width="101" height="119" frameX="0" frameY="-6" frameWidth="101" frameHeight="125" />
+<SubTexture name="GFDown0001" x="0" y="0" width="101" height="119" frameX="0" frameY="-6" frameWidth="101" frameHeight="125" />
+<SubTexture name="GFDown0002" x="101" y="0" width="98" height="125" frameX="-3" frameY="0" frameWidth="101" frameHeight="125" />
+<SubTexture name="GFDown0003" x="101" y="0" width="98" height="125" frameX="-3" frameY="0" frameWidth="101" frameHeight="125" />
+<SubTexture name="GFIdle0000" x="199" y="0" width="96" height="133" frameX="0" frameY="-2" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0001" x="295" y="0" width="97" height="133" frameX="0" frameY="-2" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0002" x="295" y="0" width="97" height="133" frameX="0" frameY="-2" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0003" x="392" y="0" width="95" height="134" frameX="-1" frameY="-1" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0004" x="392" y="0" width="95" height="134" frameX="-1" frameY="-1" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0005" x="0" y="134" width="93" height="135" frameX="-2" frameY="0" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0006" x="0" y="134" width="93" height="135" frameX="-2" frameY="0" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0007" x="0" y="134" width="93" height="135" frameX="-2" frameY="0" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0008" x="93" y="134" width="93" height="135" frameX="-2" frameY="0" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0009" x="93" y="134" width="93" height="135" frameX="-2" frameY="0" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0010" x="186" y="134" width="93" height="135" frameX="-2" frameY="0" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0011" x="186" y="134" width="93" height="135" frameX="-2" frameY="0" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0012" x="186" y="134" width="93" height="135" frameX="-2" frameY="0" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFIdle0013" x="186" y="134" width="93" height="135" frameX="-2" frameY="0" frameWidth="97" frameHeight="135" />
+<SubTexture name="GFLeft0000" x="279" y="134" width="104" height="136" frameX="0" frameY="-1" frameWidth="111" frameHeight="137" />
+<SubTexture name="GFLeft0001" x="279" y="134" width="104" height="136" frameX="0" frameY="-1" frameWidth="111" frameHeight="137" />
+<SubTexture name="GFLeft0002" x="383" y="134" width="109" height="137" frameX="-2" frameY="0" frameWidth="111" frameHeight="137" />
+<SubTexture name="GFLeft0003" x="383" y="134" width="109" height="137" frameX="-2" frameY="0" frameWidth="111" frameHeight="137" />
+<SubTexture name="GFMissDown0000" x="0" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0001" x="0" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0002" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0003" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0004" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0005" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0006" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0007" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0008" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0009" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0010" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0011" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0012" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0013" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissDown0014" x="92" y="271" width="92" height="133" frameX="-3" frameY="0" frameWidth="101" frameHeight="133" />
+<SubTexture name="GFMissLeft0000" x="184" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0001" x="184" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0002" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0003" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0004" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0005" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0006" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0007" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0008" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0009" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0010" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0011" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0012" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0013" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissLeft0014" x="292" y="271" width="108" height="140" frameX="-3" frameY="0" frameWidth="111" frameHeight="140" />
+<SubTexture name="GFMissRight0000" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0001" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0002" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0003" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0004" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0005" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0006" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0007" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0008" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0009" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0010" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissRight0011" x="400" y="271" width="90" height="139" frameX="0" frameY="0" frameWidth="97" frameHeight="139" />
+<SubTexture name="GFMissUp0000" x="0" y="411" width="89" height="140" frameX="0" frameY="-3" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0001" x="0" y="411" width="89" height="140" frameX="0" frameY="-3" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0002" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0003" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0004" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0005" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0006" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0007" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0008" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0009" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0010" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0011" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0012" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0013" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFMissUp0014" x="89" y="411" width="89" height="142" frameX="0" frameY="-1" frameWidth="89" frameHeight="143" />
+<SubTexture name="GFRight0000" x="178" y="411" width="98" height="137" frameX="0" frameY="0" frameWidth="98" frameHeight="137" />
+<SubTexture name="GFRight0001" x="178" y="411" width="98" height="137" frameX="0" frameY="0" frameWidth="98" frameHeight="137" />
+<SubTexture name="GFRight0002" x="276" y="411" width="91" height="137" frameX="0" frameY="0" frameWidth="98" frameHeight="137" />
+<SubTexture name="GFRight0003" x="276" y="411" width="91" height="137" frameX="0" frameY="0" frameWidth="98" frameHeight="137" />
+<SubTexture name="GFUp0000" x="367" y="411" width="86" height="143" frameX="-6" frameY="0" frameWidth="93" frameHeight="143" />
+<SubTexture name="GFUp0001" x="367" y="411" width="86" height="143" frameX="-6" frameY="0" frameWidth="93" frameHeight="143" />
+<SubTexture name="GFUp0002" x="0" y="554" width="90" height="140" frameX="-2" frameY="-3" frameWidth="93" frameHeight="143" />
+<SubTexture name="GFUp0003" x="0" y="554" width="90" height="140" frameX="-2" frameY="-3" frameWidth="93" frameHeight="143" />
+<SubTexture name="GF Dodge0000" x="90" y="554" width="124" height="138" frameX="0" frameY="0" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0001" x="90" y="554" width="124" height="138" frameX="0" frameY="0" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0002" x="214" y="554" width="122" height="134" frameX="0" frameY="-4" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0003" x="214" y="554" width="122" height="134" frameX="0" frameY="-4" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0004" x="336" y="554" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0005" x="336" y="554" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0006" x="336" y="554" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0007" x="457" y="554" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0008" x="457" y="554" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0009" x="0" y="694" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0010" x="0" y="694" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0011" x="0" y="694" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0012" x="0" y="694" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0013" x="0" y="694" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+<SubTexture name="GF Dodge0014" x="0" y="694" width="121" height="135" frameX="0" frameY="-3" frameWidth="124" frameHeight="138" />
+</TextureAtlas>

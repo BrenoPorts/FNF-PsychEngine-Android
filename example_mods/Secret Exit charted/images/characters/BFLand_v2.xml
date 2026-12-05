@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="BFLand_v2.png" width="237" height="349">
+	<SubTexture name="BFLand_v2 Idle0000" x="120" y="255" width="57" height="55" frameX="-20" frameY="-21" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Idle0001" x="61" y="196" width="57" height="56" frameX="-21" frameY="-20" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Idle0002" x="1" y="200" width="56" height="58" frameX="-22" frameY="-18" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Idle0003" x="61" y="134" width="57" height="59" frameX="-22" frameY="-17" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Idle0004" x="62" y="65" width="57" height="58" frameX="-21" frameY="-18" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Up0000" x="1" y="1" width="56" height="64" frameX="-27" frameY="-12" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Up0001" x="1" y="134" width="57" height="63" frameX="-26" frameY="-13" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Down0000" x="181" y="60" width="55" height="52" frameX="-19" frameY="-24" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Down0001" x="180" y="239" width="54" height="53" frameX="-19" frameY="-23" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Left0000" x="179" y="120" width="54" height="57" frameX="-16" frameY="-19" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Left0001" x="121" y="126" width="55" height="57" frameX="-17" frameY="-19" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Right0000" x="60" y="255" width="57" height="56" frameX="-28" frameY="-20" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 Right0001" x="123" y="61" width="55" height="56" frameX="-29" frameY="-20" frameWidth="95" frameHeight="81"/>
+	<SubTexture name="BFLand_v2 UpMiss0000" x="60" y="1" width="60" height="61" frameX="-9" frameY="-6" frameWidth="76" frameHeight="72"/>
+	<SubTexture name="BFLand_v2 UpMiss0001" x="1" y="68" width="58" height="63" frameX="-10" frameY="-4" frameWidth="76" frameHeight="72"/>
+	<SubTexture name="BFLand_v2 DownMiss0000" x="121" y="186" width="53" height="56" frameX="-5" frameY="-11" frameWidth="76" frameHeight="72"/>
+	<SubTexture name="BFLand_v2 DownMiss0001" x="180" y="295" width="54" height="53" frameX="-5" frameY="-14" frameWidth="76" frameHeight="72"/>
+	<SubTexture name="BFLand_v2 LeftMiss0000" x="1" y="261" width="56" height="57" frameX="-4" frameY="-10" frameWidth="76" frameHeight="72"/>
+	<SubTexture name="BFLand_v2 LeftMiss0001" x="123" y="1" width="55" height="57" frameX="-4" frameY="-10" frameWidth="76" frameHeight="72"/>
+	<SubTexture name="BFLand_v2 RightMiss0000" x="179" y="180" width="54" height="56" frameX="-14" frameY="-11" frameWidth="76" frameHeight="72"/>
+	<SubTexture name="BFLand_v2 RightMiss0001" x="181" y="1" width="55" height="56" frameX="-14" frameY="-11" frameWidth="76" frameHeight="72"/>
+</TextureAtlas>

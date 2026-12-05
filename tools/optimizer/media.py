@@ -19,6 +19,13 @@ DEFAULT_AUDIO = {
     "min_saving": 0.05,
 }
 
+DEFAULT_QUANTIZE = {
+    "enabled": False,
+    "quality": "70-95",
+    "speed": 3,
+    "min_saving": 0.05,
+}
+
 DEFAULT_VIDEO = {
     "enabled": True,
     "crf": 28,
@@ -32,6 +39,10 @@ DEFAULT_VIDEO = {
 
 def available():
     return shutil.which("ffmpeg") is not None and shutil.which("ffprobe") is not None
+
+
+def quantize_available():
+    return shutil.which("pngquant") is not None
 
 
 def probe(path):
@@ -126,7 +137,22 @@ class MediaCache:
         os.replace(temp, target)
 
 
+def quantize_png(full, settings):
+    with tempfile.TemporaryDirectory(prefix="funkin-pngquant-") as temp:
+        target = Path(temp) / "out.png"
+        command = ["pngquant", "--quality", str(settings["quality"]), "--speed", str(settings["speed"]),
+                   "--strip", "--skip-if-larger", "--force", "--output", str(target), "--", str(full)]
+        result = subprocess.run(command, capture_output=True, text=True)
+        if result.returncode in (98, 99):
+            return None
+        if result.returncode != 0 or not target.is_file():
+            raise ValueError(result.stderr.strip() or f"pngquant exited with {result.returncode}")
+        return target.read_bytes()
+
+
 def encode(full, kind, settings):
+    if kind == "pngquant":
+        return quantize_png(full, settings)
     info = probe(full)
     with tempfile.TemporaryDirectory(prefix="funkin-media-") as temp:
         target = Path(temp) / ("out" + full.suffix)
@@ -189,7 +215,9 @@ def resolve_settings(config):
     audio.update(config.get("audio", {}))
     video = dict(DEFAULT_VIDEO)
     video.update(config.get("video", {}))
-    return {"ogg": audio, "mp4": video}
+    quantize = dict(DEFAULT_QUANTIZE)
+    quantize.update(config.get("png_quantize", {}))
+    return {"ogg": audio, "mp4": video, "pngquant": quantize}
 
 
 def run(root, jobs, config, cache_dir, threads, write):
@@ -208,5 +236,6 @@ def run(root, jobs, config, cache_dir, threads, write):
         totals[entry["status"]] += 1
         totals["before"] += entry["before"]
         totals["after"] += entry["after"]
-    report = {"engine": "ffmpeg", "elapsed_ms": int((time.time() - started) * 1000), "threads": workers, "totals": totals, "files": files}
+    engine = "pngquant" if all(job["kind"] == "pngquant" for job in jobs) and jobs else "ffmpeg"
+    report = {"engine": engine, "elapsed_ms": int((time.time() - started) * 1000), "threads": workers, "totals": totals, "files": files}
     return report, 1 if totals["failed"] else 0

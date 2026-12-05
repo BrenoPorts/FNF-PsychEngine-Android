@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="OmegaMario_Ass2.png" width="701" height="659">
+	<SubTexture name="omegario down0000" x="172" y="242" width="114" height="65" rotated="true" frameX="-0" frameY="-0" frameWidth="65" frameHeight="114"/>
+	<SubTexture name="omegario down0001" x="172" y="242" width="114" height="65" rotated="true" frameX="-0" frameY="-0" frameWidth="65" frameHeight="114"/>
+	<SubTexture name="omegario down0002" x="245" y="312" width="113" height="63" rotated="true" frameX="-1" frameY="-1" frameWidth="65" frameHeight="114"/>
+	<SubTexture name="omegario down0003" x="245" y="312" width="113" height="63" rotated="true" frameX="-1" frameY="-1" frameWidth="65" frameHeight="114"/>
+	<SubTexture name="omegario exit0000" x="472" y="198" width="50" height="100" frameX="-45" frameY="-26" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0001" x="472" y="198" width="50" height="100" frameX="-45" frameY="-26" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0002" x="484" y="301" width="100" height="51" rotated="true" frameX="-44" frameY="-26" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0003" x="484" y="301" width="100" height="51" rotated="true" frameX="-44" frameY="-26" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0004" x="420" y="198" width="49" height="101" frameX="-44" frameY="-25" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0005" x="420" y="198" width="49" height="101" frameX="-44" frameY="-25" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0006" x="297" y="234" width="119" height="75" rotated="true" frameX="-28" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0007" x="297" y="234" width="119" height="75" rotated="true" frameX="-28" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0008" x="1" y="313" width="119" height="71" rotated="true" frameX="-30" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0009" x="1" y="313" width="119" height="71" rotated="true" frameX="-30" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0010" x="123" y="313" width="119" height="71" rotated="true" frameX="-30" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0011" x="123" y="313" width="119" height="71" rotated="true" frameX="-30" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0012" x="123" y="313" width="119" height="71" rotated="true" frameX="-30" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0013" x="123" y="313" width="119" height="71" rotated="true" frameX="-30" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0014" x="123" y="387" width="118" height="72" rotated="true" frameX="-29" frameY="-8" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0015" x="123" y="387" width="118" height="72" rotated="true" frameX="-29" frameY="-8" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0016" x="420" y="1" width="74" height="117" frameX="-27" frameY="-9" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0017" x="420" y="1" width="74" height="117" frameX="-27" frameY="-9" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0018" x="1" y="212" width="126" height="98" rotated="true" frameX="-5" frameY="-0" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0019" x="1" y="212" width="126" height="98" rotated="true" frameX="-5" frameY="-0" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0020" x="172" y="137" width="122" height="102" rotated="true" frameX="-1" frameY="-4" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0021" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0022" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0023" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0024" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0025" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0026" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0027" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0028" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0029" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0030" x="297" y="127" width="120" height="104" rotated="true" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0031" x="313" y="1" width="104" height="120" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0032" x="313" y="1" width="104" height="120" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0033" x="313" y="1" width="104" height="120" frameX="-0" frameY="-6" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0034" x="1" y="387" width="119" height="104" rotated="true" frameX="-0" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0035" x="1" y="387" width="119" height="104" rotated="true" frameX="-0" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0036" x="1" y="387" width="119" height="104" rotated="true" frameX="-0" frameY="-7" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0037" x="365" y="312" width="116" height="106" rotated="true" frameX="-0" frameY="-10" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0038" x="365" y="312" width="116" height="106" rotated="true" frameX="-0" frameY="-10" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0039" x="497" y="1" width="109" height="110" rotated="true" frameX="-0" frameY="-17" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0040" x="497" y="1" width="109" height="110" rotated="true" frameX="-0" frameY="-17" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0041" x="240" y="464" width="111" height="101" frameX="-2" frameY="-26" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0042" x="240" y="464" width="111" height="101" frameX="-2" frameY="-26" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0043" x="354" y="480" width="110" height="80" frameX="-4" frameY="-47" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0044" x="354" y="480" width="110" height="80" frameX="-4" frameY="-47" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0045" x="365" y="421" width="113" height="56" frameX="-7" frameY="-71" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0046" x="365" y="421" width="113" height="56" frameX="-7" frameY="-71" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0047" x="136" y="137" width="33" height="123" rotated="true" frameX="-7" frameY="-96" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0048" x="136" y="137" width="33" height="123" rotated="true" frameX="-7" frameY="-96" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0049" x="212" y="1" width="20" height="127" rotated="true" frameX="-6" frameY="-111" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0050" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0051" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0052" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0053" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0054" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0055" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0056" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0057" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0058" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0059" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0060" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0061" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0062" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0063" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0064" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0065" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0066" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0067" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0068" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0069" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0070" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0071" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0072" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0073" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario exit0074" x="1" y="1" width="12" height="138" rotated="true" frameX="-6" frameY="-119" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0000" x="119" y="544" width="54" height="97" frameX="-0" frameY="-1" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0001" x="534" y="463" width="54" height="96" frameX="-0" frameY="-2" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0002" x="534" y="562" width="54" height="96" frameX="-0" frameY="-2" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0003" x="176" y="544" width="54" height="97" frameX="-0" frameY="-1" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0004" x="176" y="544" width="54" height="97" frameX="-0" frameY="-1" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0005" x="484" y="355" width="98" height="52" rotated="true" frameX="-2" frameY="-0" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0006" x="484" y="355" width="98" height="52" rotated="true" frameX="-2" frameY="-0" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0007" x="484" y="410" width="98" height="50" rotated="true" frameX="-4" frameY="-0" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0008" x="484" y="410" width="98" height="50" rotated="true" frameX="-4" frameY="-0" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0009" x="484" y="410" width="98" height="50" rotated="true" frameX="-4" frameY="-0" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0010" x="481" y="463" width="50" height="98" frameX="-4" frameY="-0" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario idle0011" x="525" y="198" width="50" height="99" frameX="-4" frameY="-0" frameWidth="144" frameHeight="131"/>
+	<SubTexture name="omegario left0000" x="16" y="1" width="95" height="136" rotated="true" frameX="-0" frameY="-0" frameWidth="138" frameHeight="95"/>
+	<SubTexture name="omegario left0001" x="16" y="1" width="95" height="136" rotated="true" frameX="-0" frameY="-0" frameWidth="138" frameHeight="95"/>
+	<SubTexture name="omegario left0002" x="114" y="1" width="95" height="133" rotated="true" frameX="-5" frameY="-0" frameWidth="138" frameHeight="95"/>
+	<SubTexture name="omegario left0003" x="114" y="1" width="95" height="133" rotated="true" frameX="-5" frameY="-0" frameWidth="138" frameHeight="95"/>
+	<SubTexture name="omegario right0000" x="244" y="387" width="118" height="74" frameX="-5" frameY="-2" frameWidth="127" frameHeight="76"/>
+	<SubTexture name="omegario right0001" x="244" y="387" width="118" height="74" frameX="-5" frameY="-2" frameWidth="127" frameHeight="76"/>
+	<SubTexture name="omegario right0002" x="1" y="494" width="115" height="76" frameX="-4" frameY="-0" frameWidth="127" frameHeight="76"/>
+	<SubTexture name="omegario right0003" x="1" y="494" width="115" height="76" frameX="-4" frameY="-0" frameWidth="127" frameHeight="76"/>
+	<SubTexture name="omegario scream0000" x="123" y="462" width="114" height="79" frameX="-22" frameY="-19" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0001" x="497" y="114" width="106" height="81" frameX="-19" frameY="-17" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0002" x="497" y="114" width="106" height="81" frameX="-19" frameY="-17" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0003" x="1" y="573" width="98" height="85" frameX="-20" frameY="-13" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0004" x="1" y="573" width="98" height="85" frameX="-20" frameY="-13" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0005" x="354" y="564" width="92" height="94" frameX="-0" frameY="-0" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0006" x="585" y="355" width="92" height="93" frameX="-0" frameY="-1" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0007" x="606" y="114" width="94" height="91" rotated="true" frameX="-5" frameY="-0" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0008" x="233" y="568" width="93" height="90" rotated="true" frameX="-5" frameY="-1" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0009" x="606" y="114" width="94" height="91" rotated="true" frameX="-5" frameY="-0" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0010" x="233" y="568" width="93" height="90" rotated="true" frameX="-5" frameY="-1" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0011" x="606" y="114" width="94" height="91" rotated="true" frameX="-5" frameY="-0" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0012" x="233" y="568" width="93" height="90" rotated="true" frameX="-5" frameY="-1" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0013" x="606" y="114" width="94" height="91" rotated="true" frameX="-5" frameY="-0" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0014" x="233" y="568" width="93" height="90" rotated="true" frameX="-5" frameY="-1" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0015" x="606" y="114" width="94" height="91" rotated="true" frameX="-5" frameY="-0" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0016" x="233" y="568" width="93" height="90" rotated="true" frameX="-5" frameY="-1" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0017" x="606" y="114" width="94" height="91" rotated="true" frameX="-5" frameY="-0" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0018" x="609" y="1" width="91" height="93" frameX="-5" frameY="-1" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0019" x="609" y="1" width="91" height="93" frameX="-5" frameY="-1" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0020" x="578" y="208" width="91" height="79" rotated="true" frameX="-11" frameY="-4" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0021" x="578" y="208" width="91" height="79" rotated="true" frameX="-11" frameY="-4" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0022" x="449" y="564" width="71" height="93" frameX="-12" frameY="-2" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario scream0023" x="449" y="564" width="71" height="93" frameX="-12" frameY="-2" frameWidth="137" frameHeight="98"/>
+	<SubTexture name="omegario up0000" x="1" y="142" width="132" height="67" rotated="true" frameX="-4" frameY="-0" frameWidth="75" frameHeight="132"/>
+	<SubTexture name="omegario up0001" x="1" y="142" width="132" height="67" rotated="true" frameX="-4" frameY="-0" frameWidth="75" frameHeight="132"/>
+	<SubTexture name="omegario up0002" x="235" y="1" width="75" height="123" frameX="-0" frameY="-9" frameWidth="75" frameHeight="132"/>
+	<SubTexture name="omegario up0003" x="235" y="1" width="75" height="123" frameX="-0" frameY="-9" frameWidth="75" frameHeight="132"/>
+</TextureAtlas>

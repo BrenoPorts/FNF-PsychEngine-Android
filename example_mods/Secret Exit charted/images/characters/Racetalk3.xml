@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Racetalk3.png" width="1359" height="1847">
+	<SubTexture name="Racetraitors30000" x="1" y="1" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30001" x="273" y="1" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30002" x="545" y="1" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30003" x="817" y="1" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30004" x="1089" y="1" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30005" x="1" y="169" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30006" x="273" y="169" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30007" x="545" y="169" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30008" x="817" y="169" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30009" x="1089" y="169" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30010" x="1" y="337" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30011" x="273" y="337" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30012" x="545" y="337" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30013" x="817" y="337" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30014" x="1089" y="337" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30015" x="1" y="505" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30016" x="273" y="505" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30017" x="545" y="505" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30018" x="817" y="505" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30019" x="1089" y="505" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30020" x="1" y="673" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30021" x="1" y="841" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30022" x="1" y="1009" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30023" x="1" y="1177" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30024" x="1" y="1345" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30025" x="1" y="1513" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30026" x="1" y="1681" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30027" x="273" y="673" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30028" x="545" y="673" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30029" x="817" y="673" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30030" x="1089" y="673" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30031" x="273" y="841" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30032" x="273" y="1009" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30033" x="273" y="1177" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30034" x="273" y="1345" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30035" x="273" y="1345" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30036" x="273" y="1513" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30037" x="273" y="1681" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30038" x="545" y="841" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30039" x="817" y="841" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30040" x="1089" y="841" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30041" x="545" y="1009" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30042" x="817" y="1009" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30043" x="1089" y="1009" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30044" x="545" y="1177" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30045" x="545" y="1345" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30046" x="545" y="1513" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30047" x="545" y="1681" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30048" x="817" y="1177" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30049" x="1089" y="1177" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30050" x="817" y="1345" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30051" x="817" y="1513" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30052" x="817" y="1681" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+	<SubTexture name="Racetraitors30053" x="1089" y="1177" width="269" height="165" frameX="-0" frameY="-0" frameWidth="269" frameHeight="165"/>
+</TextureAtlas>

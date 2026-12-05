@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="MX_BG_Assets_2.png" width="1000" height="1002">
+	<SubTexture name="BushBlink0000" x="1" y="1" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0001" x="1" y="1" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0002" x="427" y="1" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0003" x="427" y="1" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0004" x="1" y="201" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0005" x="1" y="201" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0006" x="427" y="201" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0007" x="427" y="201" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0008" x="1" y="401" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0009" x="1" y="401" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0010" x="427" y="401" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0011" x="427" y="401" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0012" x="1" y="601" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0013" x="1" y="601" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0014" x="427" y="1" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0015" x="427" y="1" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0016" x="1" y="601" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="BushBlink0017" x="1" y="601" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+	<SubTexture name="Cloud0000" x="427" y="601" width="181" height="218" frameX="-1" frameY="-0" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0001" x="611" y="601" width="181" height="216" frameX="-0" frameY="-0" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0002" x="611" y="601" width="181" height="216" frameX="-0" frameY="-0" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0003" x="611" y="820" width="204" height="181" rotated="true" frameX="-1" frameY="-2" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0004" x="611" y="820" width="204" height="181" rotated="true" frameX="-1" frameY="-2" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0005" x="795" y="601" width="182" height="199" frameX="-2" frameY="-6" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0006" x="795" y="601" width="182" height="199" frameX="-2" frameY="-6" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0007" x="795" y="601" width="182" height="199" frameX="-2" frameY="-6" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0008" x="818" y="803" width="181" height="197" frameX="-3" frameY="-7" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0009" x="818" y="803" width="181" height="197" frameX="-3" frameY="-7" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="Cloud0010" x="818" y="803" width="181" height="197" frameX="-3" frameY="-7" frameWidth="184" frameHeight="218"/>
+	<SubTexture name="BushIdle0000" x="1" y="801" width="423" height="197" frameX="-0" frameY="-0" frameWidth="423" frameHeight="197"/>
+</TextureAtlas>

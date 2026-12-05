@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "ultra idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				6,
+				80
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "ultra left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				231,
+				36
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "ultra right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				140,
+				238
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "ultra down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				342,
+				324
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "ultra up",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Ultra_M2_Assets",
+	"position": [
+		-20,
+		380
+	],
+	"healthicon": "ultram4",
+	"flip_x": false,
+	"healthbar_colors": [
+		169,
+		57,
+		83
+	],
+	"camera_position": [
+		-210,
+		-270
+	],
+	"sing_duration": 4,
+	"scale": 8.83999999999999,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,3 @@
+change the description of the pause menu
+v1: description number
+(make sure the descriptions are named 'desc1.txt', 'desc2.txt' etc.)

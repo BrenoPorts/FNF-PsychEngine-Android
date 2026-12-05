@@ -1,0 +1,10 @@
+Speg: Charting, code, optimization and sprite editing
+ManuArtz: Ending Art, code assistance, and chart fixes
+Raul: Original song
+Mario's Madness Team: Most of the Art
+Kornelbut: Mario's Madness pause menu lua recreation
+NicolasMyt: Mario's Madness lua port, the backbone of this whole thing
+MM v2 nostalgia edition: Pixel ihy Luigi on Somari section
+All Stars but something different: GF sprite for the act 2 mimic on act 5
+SilvaGunner: Back facing pico sprite
+Fire In The Hole V5: Back facing GF sprite

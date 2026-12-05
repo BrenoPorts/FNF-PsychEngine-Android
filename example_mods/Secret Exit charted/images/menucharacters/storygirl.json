@@ -1,0 +1,11 @@
+{
+	"idle_anim": "Idle",
+	"image": "StoryGirl",
+	"position": [
+		-40,
+		83
+	],
+	"flipX": false,
+	"scale": 0.6,
+	"confirm_anim": "Idle"
+}

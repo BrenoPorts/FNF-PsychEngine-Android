@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Mario_LDO.png" width="1537" height="751">
+	<SubTexture name="ldo mario down0000" x="152" y="185" width="147" height="179" frameX="-0" frameY="-3" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0001" x="152" y="185" width="147" height="179" frameX="-0" frameY="-3" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0002" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0003" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0004" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0005" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0006" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0007" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0008" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0009" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0010" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0011" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0012" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0013" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario down0014" x="1" y="184" width="148" height="182" frameX="-0" frameY="-0" frameWidth="148" frameHeight="182"/>
+	<SubTexture name="ldo mario dumbassgeek0000" x="1401" y="186" width="133" height="183" frameX="-2" frameY="-2" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0001" x="1401" y="1" width="135" height="182" frameX="-0" frameY="-3" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0002" x="1129" y="377" width="134" height="185" frameX="-7" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0003" x="1129" y="565" width="134" height="185" frameX="-7" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0004" x="574" y="187" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0005" x="712" y="1" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0006" x="712" y="1" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0007" x="712" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0008" x="715" y="377" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0009" x="715" y="565" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0010" x="715" y="565" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0011" x="850" y="1" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0012" x="850" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0013" x="853" y="377" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0014" x="853" y="565" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0015" x="988" y="1" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0016" x="988" y="1" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0017" x="988" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0018" x="988" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0019" x="991" y="377" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0020" x="1266" y="377" width="134" height="184" frameX="-7" frameY="-1" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0021" x="1266" y="564" width="134" height="184" frameX="-7" frameY="-1" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0022" x="1264" y="1" width="134" height="185" frameX="-7" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0023" x="1264" y="189" width="134" height="185" frameX="-7" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0024" x="991" y="565" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0025" x="991" y="565" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0026" x="1126" y="1" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0027" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0028" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0029" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0030" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0031" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0032" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0033" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0034" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0035" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0036" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0037" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0038" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0039" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0040" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0041" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0042" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0043" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0044" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0045" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0046" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0047" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0048" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0049" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0050" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0051" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0052" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0053" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0054" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0055" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0056" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0057" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0058" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario dumbassgeek0059" x="1126" y="189" width="135" height="185" frameX="-6" frameY="-0" frameWidth="141" frameHeight="185"/>
+	<SubTexture name="ldo mario idle annoyed0000" x="302" y="185" width="142" height="180" frameX="-2" frameY="-3" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0001" x="431" y="554" width="139" height="180" frameX="-5" frameY="-3" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0002" x="431" y="554" width="139" height="180" frameX="-5" frameY="-3" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0003" x="290" y="554" width="138" height="182" frameX="-4" frameY="-1" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0004" x="290" y="554" width="138" height="182" frameX="-4" frameY="-1" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0005" x="1" y="369" width="139" height="183" frameX="-2" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0006" x="1" y="369" width="139" height="183" frameX="-2" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0007" x="290" y="368" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0008" x="290" y="368" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0009" x="290" y="368" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0010" x="290" y="368" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0011" x="290" y="368" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0012" x="290" y="368" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0013" x="290" y="368" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle annoyed0014" x="290" y="368" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0000" x="338" y="1" width="142" height="180" frameX="-2" frameY="-3" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0001" x="573" y="554" width="139" height="180" frameX="-5" frameY="-3" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0002" x="573" y="554" width="139" height="180" frameX="-5" frameY="-3" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0003" x="138" y="559" width="138" height="182" frameX="-4" frameY="-1" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0004" x="138" y="559" width="138" height="182" frameX="-4" frameY="-1" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0005" x="432" y="368" width="139" height="183" frameX="-2" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0006" x="432" y="368" width="139" height="183" frameX="-2" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0007" x="483" y="1" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0008" x="483" y="1" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0009" x="483" y="1" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0010" x="483" y="1" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0011" x="483" y="1" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0012" x="483" y="1" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0013" x="483" y="1" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario idle normal0014" x="483" y="1" width="139" height="183" frameX="-0" frameY="-0" frameWidth="144" frameHeight="183"/>
+	<SubTexture name="ldo mario left0000" x="1" y="1" width="167" height="180" frameX="-0" frameY="-1" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0001" x="1" y="1" width="167" height="180" frameX="-0" frameY="-1" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0002" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0003" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0004" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0005" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0006" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0007" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0008" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0009" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0010" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0011" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0012" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0013" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario left0014" x="171" y="1" width="164" height="181" frameX="-4" frameY="-0" frameWidth="168" frameHeight="181"/>
+	<SubTexture name="ldo mario right0000" x="1403" y="562" width="105" height="187" frameX="-6" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0001" x="1403" y="562" width="105" height="187" frameX="-6" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0002" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0003" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0004" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0005" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0006" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0007" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0008" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0009" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0010" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0011" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0012" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0013" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario right0014" x="1403" y="372" width="108" height="187" frameX="-0" frameY="-0" frameWidth="111" frameHeight="187"/>
+	<SubTexture name="ldo mario up0000" x="152" y="367" width="135" height="189" frameX="-0" frameY="-0" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0001" x="152" y="367" width="135" height="189" frameX="-0" frameY="-0" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0002" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0003" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0004" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0005" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0006" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0007" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0008" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0009" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0010" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0011" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0012" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0013" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+	<SubTexture name="ldo mario up0014" x="1" y="555" width="134" height="188" frameX="-0" frameY="-1" frameWidth="135" frameHeight="189"/>
+</TextureAtlas>

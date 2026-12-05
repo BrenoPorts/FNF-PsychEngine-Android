@@ -1,0 +1,41 @@
+{
+	"song": {
+		"events": [
+			[
+				1241500,
+				[
+					[
+						"Triggers All Stars",
+						"2",
+						"13.5"
+					],
+					[
+						"rotateEvent",
+						"0",
+						"0"
+					],
+					[
+						"spegZoomEvent",
+						"2",
+						"20"
+					],
+					[
+						"end",
+						"",
+						""
+					]
+				]
+			],
+			[
+				1252093.75,
+				[
+					[
+						"Triggers All Stars",
+						"tumama",
+						""
+					]
+				]
+			]
+		]
+	}
+}

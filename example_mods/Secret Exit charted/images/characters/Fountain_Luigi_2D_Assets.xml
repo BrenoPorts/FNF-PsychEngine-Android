@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Fountain_Luigi_2D_Assets.png" width="614" height="598">
+	<SubTexture name="fountain down0000" x="500" y="128" width="89" height="133" frameX="-12" frameY="-8" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0001" x="404" y="128" width="93" height="132" frameX="-8" frameY="-6" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0002" x="404" y="128" width="93" height="132" frameX="-8" frameY="-6" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0003" x="284" y="1" width="102" height="116" frameX="-0" frameY="-0" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0004" x="284" y="1" width="102" height="116" frameX="-0" frameY="-0" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0005" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0006" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0007" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0008" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0009" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0010" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0011" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0012" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0013" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain down0014" x="389" y="1" width="99" height="117" frameX="-3" frameY="-2" frameWidth="102" frameHeight="141"/>
+	<SubTexture name="fountain idle0000" x="513" y="264" width="68" height="159" frameX="-1" frameY="-1" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0001" x="1" y="382" width="70" height="159" frameX="-0" frameY="-1" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0002" x="1" y="382" width="70" height="159" frameX="-0" frameY="-1" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0003" x="74" y="388" width="70" height="159" frameX="-0" frameY="-0" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0004" x="74" y="388" width="70" height="159" frameX="-0" frameY="-0" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0005" x="384" y="263" width="62" height="158" frameX="-3" frameY="-0" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0006" x="384" y="263" width="62" height="158" frameX="-3" frameY="-0" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0007" x="256" y="251" width="61" height="157" frameX="-0" frameY="-1" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0008" x="256" y="251" width="61" height="157" frameX="-0" frameY="-1" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0009" x="320" y="251" width="61" height="157" frameX="-0" frameY="-1" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0010" x="320" y="251" width="61" height="157" frameX="-0" frameY="-1" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0011" x="449" y="264" width="61" height="158" frameX="-2" frameY="-0" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0012" x="449" y="264" width="61" height="158" frameX="-2" frameY="-0" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0013" x="449" y="264" width="61" height="158" frameX="-2" frameY="-0" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain idle0014" x="449" y="264" width="61" height="158" frameX="-2" frameY="-0" frameWidth="70" frameHeight="160"/>
+	<SubTexture name="fountain left0000" x="491" y="1" width="122" height="124" frameX="-0" frameY="-5" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0001" x="278" y="121" width="123" height="127" frameX="-3" frameY="-4" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0002" x="278" y="121" width="123" height="127" frameX="-3" frameY="-4" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0003" x="1" y="240" width="124" height="139" frameX="-17" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0004" x="1" y="240" width="124" height="139" frameX="-17" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0005" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0006" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0007" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0008" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0009" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0010" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0011" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0012" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0013" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain left0014" x="128" y="246" width="125" height="139" frameX="-14" frameY="-0" frameWidth="141" frameHeight="139"/>
+	<SubTexture name="fountain right0000" x="1" y="1" width="139" height="109" frameX="-16" frameY="-2" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0001" x="143" y="1" width="138" height="114" frameX="-14" frameY="-2" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0002" x="143" y="1" width="138" height="114" frameX="-14" frameY="-2" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0003" x="1" y="113" width="135" height="124" frameX="-0" frameY="-1" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0004" x="1" y="113" width="135" height="124" frameX="-0" frameY="-1" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0005" x="139" y="118" width="136" height="125" frameX="-1" frameY="-0" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0006" x="139" y="118" width="136" height="125" frameX="-1" frameY="-0" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0007" x="139" y="118" width="136" height="125" frameX="-1" frameY="-0" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0008" x="139" y="118" width="136" height="125" frameX="-1" frameY="-0" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0009" x="139" y="118" width="136" height="125" frameX="-1" frameY="-0" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0010" x="139" y="118" width="136" height="125" frameX="-1" frameY="-0" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0011" x="139" y="118" width="136" height="125" frameX="-1" frameY="-0" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain right0012" x="139" y="118" width="136" height="125" frameX="-1" frameY="-0" frameWidth="155" frameHeight="125"/>
+	<SubTexture name="fountain up0000" x="349" y="424" width="94" height="171" frameX="-5" frameY="-0" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0001" x="446" y="426" width="95" height="171" frameX="-4" frameY="-3" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0002" x="446" y="426" width="95" height="171" frameX="-4" frameY="-3" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0003" x="147" y="388" width="99" height="163" frameX="-0" frameY="-22" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0004" x="147" y="388" width="99" height="163" frameX="-0" frameY="-22" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0005" x="249" y="411" width="97" height="164" frameX="-2" frameY="-21" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0006" x="249" y="411" width="97" height="164" frameX="-2" frameY="-21" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0007" x="249" y="411" width="97" height="164" frameX="-2" frameY="-21" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0008" x="249" y="411" width="97" height="164" frameX="-2" frameY="-21" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0009" x="249" y="411" width="97" height="164" frameX="-2" frameY="-21" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0010" x="249" y="411" width="97" height="164" frameX="-2" frameY="-21" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0011" x="249" y="411" width="97" height="164" frameX="-2" frameY="-21" frameWidth="99" frameHeight="185"/>
+	<SubTexture name="fountain up0012" x="249" y="411" width="97" height="164" frameX="-2" frameY="-21" frameWidth="99" frameHeight="185"/>
+</TextureAtlas>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Too_Late_Pico_ass_sets_v2.png" width="740" height="697">
+	<SubTexture name="Pico Idle dance0000" x="1" y="1" width="150" height="110" frameX="-0" frameY="-4" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0001" x="1" y="1" width="150" height="110" frameX="-0" frameY="-4" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0002" x="1" y="114" width="148" height="109" frameX="-0" frameY="-5" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0003" x="1" y="114" width="148" height="109" frameX="-0" frameY="-5" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0004" x="154" y="1" width="137" height="123" frameX="-11" frameY="-2" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0005" x="154" y="1" width="137" height="123" frameX="-11" frameY="-2" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0006" x="1" y="226" width="149" height="119" frameX="-0" frameY="-1" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0007" x="1" y="226" width="149" height="119" frameX="-0" frameY="-1" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0008" x="294" y="1" width="149" height="114" frameX="-1" frameY="-0" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0009" x="294" y="1" width="149" height="114" frameX="-1" frameY="-0" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0010" x="1" y="348" width="149" height="114" frameX="-2" frameY="-0" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0011" x="1" y="348" width="149" height="114" frameX="-2" frameY="-0" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0012" x="153" y="127" width="149" height="115" frameX="-2" frameY="-0" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0013" x="153" y="127" width="149" height="115" frameX="-2" frameY="-0" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="Pico Idle dance0014" x="446" y="1" width="150" height="114" frameX="-1" frameY="-0" frameWidth="151" frameHeight="125"/>
+	<SubTexture name="PicoDown0000" x="136" y="574" width="160" height="90" frameX="-2" frameY="-2" frameWidth="163" frameHeight="92"/>
+	<SubTexture name="PicoDown0001" x="136" y="574" width="160" height="90" frameX="-2" frameY="-2" frameWidth="163" frameHeight="92"/>
+	<SubTexture name="PicoDown0002" x="417" y="353" width="163" height="92" frameX="-0" frameY="-0" frameWidth="163" frameHeight="92"/>
+	<SubTexture name="PicoDown0003" x="417" y="353" width="163" height="92" frameX="-0" frameY="-0" frameWidth="163" frameHeight="92"/>
+	<SubTexture name="PicoLeft0000" x="266" y="461" width="156" height="110" frameX="-0" frameY="-0" frameWidth="161" frameHeight="110"/>
+	<SubTexture name="PicoLeft0001" x="266" y="461" width="156" height="110" frameX="-0" frameY="-0" frameWidth="161" frameHeight="110"/>
+	<SubTexture name="PicoLeft0002" x="583" y="327" width="156" height="110" frameX="-5" frameY="-0" frameWidth="161" frameHeight="110"/>
+	<SubTexture name="PicoLeft0003" x="583" y="327" width="156" height="110" frameX="-5" frameY="-0" frameWidth="161" frameHeight="110"/>
+	<SubTexture name="PicoRight0000" x="299" y="574" width="147" height="122" frameX="-0" frameY="-0" frameWidth="147" frameHeight="122"/>
+	<SubTexture name="PicoRight0001" x="299" y="574" width="147" height="122" frameX="-0" frameY="-0" frameWidth="147" frameHeight="122"/>
+	<SubTexture name="PicoRight0002" x="583" y="440" width="136" height="121" frameX="-0" frameY="-1" frameWidth="147" frameHeight="122"/>
+	<SubTexture name="PicoRight0003" x="583" y="440" width="136" height="121" frameX="-0" frameY="-1" frameWidth="147" frameHeight="122"/>
+	<SubTexture name="PicoUp0000" x="583" y="564" width="132" height="128" frameX="-0" frameY="-0" frameWidth="132" frameHeight="128"/>
+	<SubTexture name="PicoUp0001" x="583" y="564" width="132" height="128" frameX="-0" frameY="-0" frameWidth="132" frameHeight="128"/>
+	<SubTexture name="PicoUp0002" x="449" y="448" width="125" height="132" rotated="true" frameX="-0" frameY="-3" frameWidth="132" frameHeight="128"/>
+	<SubTexture name="PicoUp0003" x="449" y="448" width="125" height="132" rotated="true" frameX="-0" frameY="-3" frameWidth="132" frameHeight="128"/>
+	<SubTexture name="PicoCrouchIdle0000" x="305" y="118" width="132" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0001" x="305" y="118" width="132" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0002" x="599" y="1" width="132" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0003" x="599" y="1" width="132" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0004" x="1" y="572" width="132" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0005" x="1" y="572" width="132" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0006" x="1" y="572" width="132" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0007" x="153" y="352" width="131" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0008" x="153" y="352" width="131" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0009" x="153" y="352" width="131" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0010" x="287" y="245" width="131" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0011" x="287" y="245" width="131" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0012" x="287" y="245" width="131" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchIdle0013" x="287" y="245" width="131" height="105" frameX="-0" frameY="-0" frameWidth="132" frameHeight="105"/>
+	<SubTexture name="PicoCrouchDown0000" x="1" y="465" width="131" height="104" frameX="-0" frameY="-0" frameWidth="131" frameHeight="104"/>
+	<SubTexture name="PicoCrouchDown0001" x="1" y="465" width="131" height="104" frameX="-0" frameY="-0" frameWidth="131" frameHeight="104"/>
+	<SubTexture name="PicoCrouchDown0002" x="153" y="245" width="131" height="104" frameX="-0" frameY="-0" frameWidth="131" frameHeight="104"/>
+	<SubTexture name="PicoCrouchDown0003" x="153" y="245" width="131" height="104" frameX="-0" frameY="-0" frameWidth="131" frameHeight="104"/>
+	<SubTexture name="PicoCrouchLeft0000" x="440" y="118" width="126" height="105" frameX="-0" frameY="-0" frameWidth="126" frameHeight="105"/>
+	<SubTexture name="PicoCrouchLeft0001" x="440" y="118" width="126" height="105" frameX="-0" frameY="-0" frameWidth="126" frameHeight="105"/>
+	<SubTexture name="PicoCrouchLeft0002" x="599" y="109" width="126" height="105" frameX="-0" frameY="-0" frameWidth="126" frameHeight="105"/>
+	<SubTexture name="PicoCrouchLeft0003" x="599" y="109" width="126" height="105" frameX="-0" frameY="-0" frameWidth="126" frameHeight="105"/>
+	<SubTexture name="PicoCrouchRight0000" x="136" y="465" width="127" height="106" frameX="-1" frameY="-0" frameWidth="128" frameHeight="106"/>
+	<SubTexture name="PicoCrouchRight0001" x="136" y="465" width="127" height="106" frameX="-1" frameY="-0" frameWidth="128" frameHeight="106"/>
+	<SubTexture name="PicoCrouchRight0002" x="287" y="353" width="127" height="105" frameX="-0" frameY="-1" frameWidth="128" frameHeight="106"/>
+	<SubTexture name="PicoCrouchRight0003" x="287" y="353" width="127" height="105" frameX="-0" frameY="-1" frameWidth="128" frameHeight="106"/>
+	<SubTexture name="PicoCrouchUp0000" x="421" y="226" width="127" height="108" frameX="-0" frameY="-0" frameWidth="128" frameHeight="108"/>
+	<SubTexture name="PicoCrouchUp0001" x="421" y="226" width="127" height="108" frameX="-0" frameY="-0" frameWidth="128" frameHeight="108"/>
+	<SubTexture name="PicoCrouchUp0002" x="569" y="217" width="128" height="107" frameX="-0" frameY="-1" frameWidth="128" frameHeight="108"/>
+	<SubTexture name="PicoCrouchUp0003" x="569" y="217" width="128" height="107" frameX="-0" frameY="-1" frameWidth="128" frameHeight="108"/>
+</TextureAtlas>

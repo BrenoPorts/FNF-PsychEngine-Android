@@ -1,0 +1,59 @@
+Hey, here i have the Secret Exit update
+and Merry Christmas
+
+The update adds:
+-A nerfed/easier chart for the song (Skill issue)
+-Remade mimics
+-A little rechart on some parts
+
+(If low quality is used, mimics stages won't appear)
+
+[Credits] {
+Speg: I wonder who made this... (Chart, code and optimization)
+Link: https://www.youtube.com/@spegFNF
+
+Manu: He partied my no party (fixed the "No Party" stage, thumbnail art and Ending art)
+Link: https://www.youtube.com/@ManuArtz1
+
+Kornelbut: My game freezed... oh, it's just paused (Mario's Madness pause menu recreation)
+Link: https://gamebanana.com/members/1929464
+
+Mario's Madness V2 nostalgia edition: They surely hate me (IHY pixel sprites on Somari mimic on act 5)
+Link: https://gamebanana.com/mods/507175
+
+All Stars but something different: I think gf isn't here (GF sprites for All Stars act 2 mimic on act 5)
+Link: https://gamebanana.com/mods/563722
+
+NicolasMyt: Why i feel my code isn't mine? (The Mario's Madness port I used)
+Link: https://www.youtube.com/@BfMyt10
+
+Raul: Who is him? (Composed Secret Exit)
+Link: https://www.youtube.com/@raul-music
+
+Friday Night Funkin': Mario's Madness: WTF Secret Exit bad ending mix (Original mod/Most of assets used here)
+Link: https://gamebanana.com/mods/359554
+}
+
+The Song: https://www.youtube.com/watch?v=dWCZqByP8ho
+
+() Story mode menu
+() Intro cutscene
+(some second) Act 1
+() Act 2
+() LG, Y0sh and W4r
+() Act 3
+() GF Takes the powerstar
+() BF appear
+() Act 4
+() Act 5
+() Dialogue
+() BF die
+() Go Pico
+() Mimics appear
+() Again Ultra M
+() Bpm Change
+() Mimics again
+() The final encounter
+() The end
+
+The Playable Chart: After the video end

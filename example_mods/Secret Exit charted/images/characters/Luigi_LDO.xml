@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Luigi_LDO.png" width="1458" height="782">
+	<SubTexture name="ldo luigi down0000" x="1105" y="661" width="210" height="90" rotated="true" frameX="-0" frameY="-3" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0001" x="1367" y="1" width="90" height="210" frameX="-0" frameY="-3" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0002" x="1277" y="1" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0003" x="1277" y="1" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0004" x="1277" y="217" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0005" x="1277" y="217" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0006" x="1277" y="433" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0007" x="1277" y="433" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0008" x="1277" y="433" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0009" x="1277" y="433" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0010" x="1277" y="433" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0011" x="1277" y="433" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0012" x="1277" y="433" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0013" x="1277" y="433" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi down0014" x="1277" y="433" width="87" height="213" frameX="-0" frameY="-0" frameWidth="90" frameHeight="213"/>
+	<SubTexture name="ldo luigi idle0000" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0001" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0002" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0003" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0004" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0005" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0006" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0007" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0008" x="639" y="222" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0009" x="639" y="222" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0010" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0011" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0012" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0013" x="639" y="222" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0014" x="639" y="222" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0015" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0016" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0017" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0018" x="1184" y="221" width="89" height="216" frameX="-1" frameY="-2" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0019" x="912" y="443" width="89" height="217" frameX="-1" frameY="-1" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0020" x="912" y="443" width="89" height="217" frameX="-1" frameY="-1" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0021" x="639" y="443" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0022" x="639" y="443" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0023" x="639" y="443" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0024" x="639" y="443" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0025" x="639" y="443" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0026" x="639" y="443" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0027" x="639" y="443" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0028" x="1" y="692" width="218" height="89" rotated="true" frameX="-1" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0029" x="1" y="692" width="218" height="89" rotated="true" frameX="-1" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0030" x="222" y="692" width="218" height="88" rotated="true" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0031" x="222" y="692" width="218" height="88" rotated="true" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0032" x="443" y="689" width="218" height="88" rotated="true" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0033" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0034" x="730" y="222" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0035" x="730" y="222" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0036" x="730" y="443" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0037" x="730" y="443" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0038" x="819" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0039" x="821" y="222" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0040" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0041" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0042" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0043" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0044" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0045" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0046" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0047" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0048" x="821" y="443" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0049" x="821" y="443" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0050" x="821" y="443" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0051" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0052" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0053" x="664" y="664" width="218" height="88" rotated="true" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0054" x="664" y="664" width="218" height="88" rotated="true" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0055" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0056" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0057" x="821" y="443" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0058" x="821" y="443" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0059" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0060" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0061" x="664" y="664" width="218" height="88" rotated="true" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0062" x="664" y="664" width="218" height="88" rotated="true" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0063" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0064" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0065" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0066" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0067" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0068" x="728" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0069" x="910" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0070" x="910" y="1" width="88" height="218" frameX="-0" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0071" x="912" y="222" width="89" height="218" frameX="-1" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0072" x="912" y="222" width="89" height="218" frameX="-1" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0073" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi idle0074" x="637" y="1" width="88" height="218" frameX="-2" frameY="-0" frameWidth="90" frameHeight="218"/>
+	<SubTexture name="ldo luigi left0000" x="1001" y="1" width="87" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0001" x="1004" y="221" width="87" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0002" x="1004" y="441" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0003" x="1091" y="1" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0004" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0005" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0006" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0007" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0008" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0009" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0010" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0011" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0012" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0013" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi left0014" x="1094" y="221" width="87" height="217" frameX="-6" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0000" x="1186" y="440" width="88" height="216" frameX="-5" frameY="-1" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0001" x="1186" y="440" width="88" height="216" frameX="-5" frameY="-1" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0002" x="1094" y="441" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0003" x="1094" y="441" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0004" x="885" y="664" width="217" height="89" rotated="true" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0005" x="885" y="664" width="217" height="89" rotated="true" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0006" x="1181" y="1" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0007" x="1181" y="1" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0008" x="1181" y="1" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0009" x="1181" y="1" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0010" x="1181" y="1" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0011" x="1181" y="1" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0012" x="1181" y="1" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0013" x="1181" y="1" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi right0014" x="1181" y="1" width="89" height="217" frameX="-0" frameY="-0" frameWidth="93" frameHeight="217"/>
+	<SubTexture name="ldo luigi sad react0000" x="1" y="319" width="219" height="85" rotated="true" frameX="-8" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0001" x="223" y="319" width="219" height="85" rotated="true" frameX="-8" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0002" x="226" y="226" width="219" height="90" rotated="true" frameX="-3" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0003" x="226" y="226" width="219" height="90" rotated="true" frameX="-3" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0004" x="1" y="407" width="219" height="94" rotated="true" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0005" x="1" y="407" width="219" height="94" rotated="true" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0006" x="223" y="407" width="219" height="92" rotated="true" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0007" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0008" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0009" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0010" x="1" y="407" width="219" height="94" rotated="true" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0011" x="1" y="407" width="219" height="94" rotated="true" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0012" x="223" y="407" width="219" height="92" rotated="true" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0013" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0014" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0015" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0016" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0017" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0018" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0019" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0020" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0021" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0022" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0023" x="363" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0024" x="448" y="223" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0025" x="1" y="504" width="219" height="93" rotated="true" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0026" x="223" y="502" width="219" height="93" rotated="true" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0027" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0028" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0029" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0030" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0031" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0032" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0033" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0034" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0035" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0036" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0037" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0038" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0039" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0040" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0041" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0042" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0043" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0044" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0045" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0046" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0047" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0048" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0049" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0050" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0051" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0052" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0053" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0054" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0055" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0056" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0057" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0058" x="459" y="1" width="93" height="219" frameX="-0" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0059" x="544" y="223" width="92" height="219" frameX="-1" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0060" x="544" y="223" width="92" height="219" frameX="-1" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0061" x="1" y="600" width="219" height="89" rotated="true" frameX="-4" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0062" x="1" y="600" width="219" height="89" rotated="true" frameX="-4" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0063" x="223" y="598" width="219" height="88" rotated="true" frameX="-5" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0064" x="223" y="598" width="219" height="88" rotated="true" frameX="-5" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0065" x="555" y="1" width="79" height="219" frameX="-21" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0066" x="445" y="445" width="79" height="219" frameX="-21" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi sad react0067" x="527" y="445" width="87" height="219" frameX="-24" frameY="-0" frameWidth="111" frameHeight="219"/>
+	<SubTexture name="ldo luigi up0000" x="1" y="1" width="88" height="225" frameX="-0" frameY="-0" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0001" x="92" y="1" width="88" height="225" frameX="-0" frameY="-0" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0002" x="183" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0003" x="183" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0004" x="1" y="229" width="222" height="87" rotated="true" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0005" x="1" y="229" width="222" height="87" rotated="true" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0006" x="273" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0007" x="273" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0008" x="273" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0009" x="273" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0010" x="273" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0011" x="273" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0012" x="273" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0013" x="273" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+	<SubTexture name="ldo luigi up0014" x="273" y="1" width="87" height="222" frameX="-1" frameY="-3" frameWidth="88" frameHeight="225"/>
+</TextureAtlas>

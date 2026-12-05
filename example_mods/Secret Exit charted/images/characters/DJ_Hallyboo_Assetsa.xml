@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="DJ_Hallyboo_Assetsa.png" width="502" height="876">
+	<SubTexture name="HallyDown0000" x="253" y="741" width="124" height="130" frameX="-0" frameY="-5" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyDown0001" x="127" y="736" width="123" height="136" frameX="-1" frameY="-5" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyDown0002" x="127" y="736" width="123" height="136" frameX="-1" frameY="-5" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyDown0003" x="1" y="605" width="123" height="137" frameX="-0" frameY="-0" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyDown0004" x="1" y="605" width="123" height="137" frameX="-0" frameY="-0" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyDown0005" x="1" y="605" width="123" height="137" frameX="-0" frameY="-0" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyDown0006" x="254" y="601" width="123" height="137" frameX="-0" frameY="-0" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyDown0007" x="254" y="601" width="123" height="137" frameX="-0" frameY="-0" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyDown0008" x="254" y="601" width="123" height="137" frameX="-0" frameY="-0" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyDown0009" x="254" y="601" width="123" height="137" frameX="-0" frameY="-0" frameWidth="124" frameHeight="141"/>
+	<SubTexture name="HallyIdle0000" x="265" y="317" width="127" height="140" frameX="-0" frameY="-1" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0001" x="265" y="317" width="127" height="140" frameX="-0" frameY="-1" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0002" x="256" y="460" width="125" height="138" frameX="-1" frameY="-3" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0003" x="256" y="460" width="125" height="138" frameX="-1" frameY="-3" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0004" x="128" y="595" width="123" height="138" frameX="-2" frameY="-2" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0005" x="128" y="595" width="123" height="138" frameX="-2" frameY="-2" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0006" x="128" y="595" width="123" height="138" frameX="-2" frameY="-2" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0007" x="1" y="463" width="124" height="139" frameX="-2" frameY="-0" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0008" x="1" y="463" width="124" height="139" frameX="-2" frameY="-0" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0009" x="1" y="463" width="124" height="139" frameX="-2" frameY="-0" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0010" x="128" y="453" width="125" height="139" frameX="-2" frameY="-0" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0011" x="128" y="453" width="125" height="139" frameX="-2" frameY="-0" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyIdle0012" x="128" y="453" width="125" height="139" frameX="-2" frameY="-0" frameWidth="127" frameHeight="141"/>
+	<SubTexture name="HallyLeft0000" x="1" y="745" width="123" height="130" frameX="-0" frameY="-0" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyLeft0001" x="380" y="601" width="121" height="130" frameX="-0" frameY="-0" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyLeft0002" x="380" y="601" width="121" height="130" frameX="-0" frameY="-0" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyLeft0003" x="384" y="460" width="117" height="128" frameX="-7" frameY="-2" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyLeft0004" x="384" y="460" width="117" height="128" frameX="-7" frameY="-2" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyLeft0005" x="384" y="460" width="117" height="128" frameX="-7" frameY="-2" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyLeft0006" x="380" y="734" width="117" height="128" frameX="-7" frameY="-2" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyLeft0007" x="380" y="734" width="117" height="128" frameX="-7" frameY="-2" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyLeft0008" x="380" y="734" width="117" height="128" frameX="-7" frameY="-2" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyLeft0009" x="380" y="734" width="117" height="128" frameX="-7" frameY="-2" frameWidth="124" frameHeight="130"/>
+	<SubTexture name="HallyRight0000" x="164" y="162" width="134" height="141" frameX="-0" frameY="-2" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyRight0001" x="1" y="173" width="133" height="140" frameX="-3" frameY="-4" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyRight0002" x="1" y="173" width="133" height="140" frameX="-3" frameY="-4" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyRight0003" x="137" y="306" width="125" height="144" frameX="-9" frameY="-0" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyRight0004" x="137" y="306" width="125" height="144" frameX="-9" frameY="-0" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyRight0005" x="137" y="306" width="125" height="144" frameX="-9" frameY="-0" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyRight0006" x="1" y="316" width="124" height="144" frameX="-10" frameY="-0" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyRight0007" x="1" y="316" width="124" height="144" frameX="-10" frameY="-0" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyRight0008" x="1" y="316" width="124" height="144" frameX="-10" frameY="-0" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyRight0009" x="1" y="316" width="124" height="144" frameX="-10" frameY="-0" frameWidth="136" frameHeight="144"/>
+	<SubTexture name="HallyUp0000" x="1" y="1" width="160" height="169" frameX="-0" frameY="-0" frameWidth="162" frameHeight="169"/>
+	<SubTexture name="HallyUp0001" x="329" y="159" width="159" height="155" frameX="-0" frameY="-0" frameWidth="162" frameHeight="169"/>
+	<SubTexture name="HallyUp0002" x="329" y="159" width="159" height="155" frameX="-0" frameY="-0" frameWidth="162" frameHeight="169"/>
+	<SubTexture name="HallyUp0003" x="329" y="1" width="162" height="155" frameX="-0" frameY="-7" frameWidth="162" frameHeight="169"/>
+	<SubTexture name="HallyUp0004" x="329" y="1" width="162" height="155" frameX="-0" frameY="-7" frameWidth="162" frameHeight="169"/>
+	<SubTexture name="HallyUp0005" x="329" y="1" width="162" height="155" frameX="-0" frameY="-7" frameWidth="162" frameHeight="169"/>
+	<SubTexture name="HallyUp0006" x="164" y="1" width="162" height="158" frameX="-0" frameY="-7" frameWidth="162" frameHeight="169"/>
+	<SubTexture name="HallyUp0007" x="164" y="1" width="162" height="158" frameX="-0" frameY="-7" frameWidth="162" frameHeight="169"/>
+	<SubTexture name="HallyUp0008" x="164" y="1" width="162" height="158" frameX="-0" frameY="-7" frameWidth="162" frameHeight="169"/>
+	<SubTexture name="HallyUp0009" x="164" y="1" width="162" height="158" frameX="-0" frameY="-7" frameWidth="162" frameHeight="169"/>
+</TextureAtlas>

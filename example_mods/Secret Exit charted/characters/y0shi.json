@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "yoshi idle"
+		},
+		{
+			"offsets": [
+				59,
+				-10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "yoshi left"
+		},
+		{
+			"offsets": [
+				23,
+				-108
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "yoshi down"
+		},
+		{
+			"offsets": [
+				-140,
+				49
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "yoshi right"
+		},
+		{
+			"offsets": [
+				-22,
+				84
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "YOSHI UP"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/yoshi",
+	"position": [
+		290,
+		580
+	],
+	"healthicon": "Y0SH",
+	"flip_x": false,
+	"healthbar_colors": [
+		76,
+		115,
+		89
+	],
+	"camera_position": [
+		-210,
+		-300
+	],
+	"sing_duration": 4,
+	"scale": 4.8,
+	"_editor_isPlayer": false
+}

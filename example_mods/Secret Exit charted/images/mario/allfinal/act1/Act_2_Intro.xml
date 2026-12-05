@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Act_2_Intro.png">
+<SubTexture name="Anim10000" x="0" y="0" width="136" height="131" frameX="0" frameY="0" frameWidth="136" frameHeight="131" />
+<SubTexture name="EyesBG0000" x="428" y="362" width="292" height="20" frameX="0" frameY="-58" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0001" x="428" y="337" width="292" height="25" frameX="0" frameY="-58" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0002" x="0" y="387" width="292" height="69" frameX="0" frameY="-32" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0003" x="0" y="387" width="292" height="69" frameX="0" frameY="-32" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0004" x="428" y="239" width="292" height="98" frameX="0" frameY="-16" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0005" x="428" y="239" width="292" height="98" frameX="0" frameY="-16" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0006" x="428" y="124" width="292" height="115" frameX="0" frameY="-7" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0007" x="428" y="124" width="292" height="115" frameX="0" frameY="-7" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0008" x="428" y="0" width="292" height="124" frameX="0" frameY="-2" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0009" x="428" y="0" width="292" height="124" frameX="0" frameY="-2" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0010" x="136" y="0" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0011" x="136" y="0" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0012" x="136" y="0" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0013" x="0" y="131" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0014" x="0" y="131" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0015" x="0" y="131" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0016" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0017" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0018" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0019" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0020" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0021" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0022" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0023" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0024" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0025" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0026" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0027" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0028" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+<SubTexture name="EyesBG0029" x="0" y="259" width="292" height="128" frameX="0" frameY="0" frameWidth="292" frameHeight="128" />
+</TextureAtlas>

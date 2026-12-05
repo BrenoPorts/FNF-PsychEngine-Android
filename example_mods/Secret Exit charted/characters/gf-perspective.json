@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [-1,0],
+			"loop": false,
+			"fps": 20,
+			"anim": "idle",
+			"indices": [],
+			"name": "gf-perspective Idle-Dance"
+		},
+		{
+			"offsets": [-1,2],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "gf-perspective Dance-Up"
+		},
+		{
+			"offsets": [0,0],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "gf-perspective Dance-Left"
+		},
+		{
+			"offsets": [1,-1],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "gf-perspective Dance-Down"
+		},
+		{
+			"offsets": [3,0],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "gf-perspective Dance-Right"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/gf-perspective",
+	"position": [430,-210],
+	"healthicon": "gf",
+	"flip_x": true,
+	"healthbar_colors": [165,0,77],
+	"camera_position": [140,220],
+	"sing_duration": 4.1,
+	"scale": 2,
+	"_editor_isPlayer": false
+}

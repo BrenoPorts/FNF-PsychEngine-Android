@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="MM_Menu_Assets_FINAL.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="mods basic0000" x="690" y="0" width="303" height = "304" frameX = "-300" frameY = "70" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods white0000" x="1003" y="0" width="303" height = "304" frameX = "-300" frameY = "70" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods white0001" x="1003" y="0" width="303" height = "304" frameX = "-300" frameY = "70" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods white0002" x="1316" y="0" width="303" height = "304" frameX = "-300" frameY = "70" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods white0003" x="1316" y="0" width="303" height = "304" frameX = "-300" frameY = "70" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods white0004" x="1629" y="0" width="303" height = "304" frameX = "-300" frameY = "70" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods white0005" x="1629" y="0" width="303" height = "304" frameX = "-300" frameY = "70" frameWidth = "303" frameHeight = "304"/>
+
+	<SubTexture name="mods idle0000" x="690" y="0" width="303" height = "304" frameX = "-300" frameY = "170" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods selected0000" x="1003" y="0" width="303" height = "304" frameX = "-300" frameY = "170" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods selected0001" x="1003" y="0" width="303" height = "304" frameX = "-300" frameY = "170" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods selected0002" x="1316" y="0" width="303" height = "304" frameX = "-300" frameY = "170" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods selected0003" x="1316" y="0" width="303" height = "304" frameX = "-300" frameY = "170" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods selected0004" x="1629" y="0" width="303" height = "304" frameX = "-300" frameY = "170" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="mods selected0005" x="1629" y="0" width="303" height = "304" frameX = "-300" frameY = "170" frameWidth = "303" frameHeight = "304"/>
+</TextureAtlas>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="MM_Menu_Assets_FINAL.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="credits basic0000" x="324" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits white0000" x="756" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits white0001" x="756" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits white0002" x="1188" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits white0003" x="1188" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits white0004" x="1620" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits white0005" x="1620" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits white0006" x="0" y="172" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits white0007" x="0" y="172" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+
+	<SubTexture name="credits idle0000" x="324" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits selected0000" x="756" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits selected0001" x="756" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits selected0002" x="1188" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits selected0003" x="1188" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits selected0004" x="1620" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits selected0005" x="1620" y="0" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits selected0006" x="0" y="172" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+	<SubTexture name="credits selected0007" x="0" y="172" width="422" height= "162" frameX = "0" frameY = "-30" frameWidth = "422" frameHeight = "162"/>
+</TextureAtlas>

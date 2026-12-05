@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Too_Late_Luigi_Assets_causape.png" width="1379" height="1721">
+	<SubTexture name="LuigiDown0000" x="1" y="1" width="340" height="196" frameX="-0" frameY="-4" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0001" x="344" y="1" width="341" height="197" frameX="-0" frameY="-3" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0002" x="344" y="1" width="341" height="197" frameX="-0" frameY="-3" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0003" x="688" y="1" width="341" height="200" frameX="-0" frameY="-0" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0004" x="688" y="1" width="341" height="200" frameX="-0" frameY="-0" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0005" x="1032" y="1" width="341" height="200" frameX="-0" frameY="-0" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0006" x="1032" y="1" width="341" height="200" frameX="-0" frameY="-0" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0007" x="1032" y="1" width="341" height="200" frameX="-0" frameY="-0" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0008" x="1032" y="1" width="341" height="200" frameX="-0" frameY="-0" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0009" x="1032" y="1" width="341" height="200" frameX="-0" frameY="-0" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0010" x="1032" y="1" width="341" height="200" frameX="-0" frameY="-0" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiDown0011" x="1032" y="1" width="341" height="200" frameX="-0" frameY="-0" frameWidth="341" frameHeight="200"/>
+	<SubTexture name="LuigiIdle0000" x="309" y="452" width="260" height="258" rotated="true" frameX="-0" frameY="-4" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0001" x="572" y="457" width="260" height="258" rotated="true" frameX="-0" frameY="-4" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0002" x="572" y="457" width="260" height="258" rotated="true" frameX="-0" frameY="-4" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0003" x="835" y="458" width="260" height="259" rotated="true" frameX="-1" frameY="-4" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0004" x="835" y="458" width="260" height="259" rotated="true" frameX="-1" frameY="-4" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0005" x="268" y="713" width="263" height="261" rotated="true" frameX="-4" frameY="-1" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0006" x="268" y="713" width="263" height="261" rotated="true" frameX="-4" frameY="-1" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0007" x="268" y="713" width="263" height="261" rotated="true" frameX="-4" frameY="-1" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0008" x="1098" y="458" width="264" height="260" rotated="true" frameX="-5" frameY="-0" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0009" x="1098" y="458" width="264" height="260" rotated="true" frameX="-5" frameY="-0" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0010" x="1098" y="458" width="264" height="260" rotated="true" frameX="-5" frameY="-0" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0011" x="1" y="699" width="264" height="260" rotated="true" frameX="-5" frameY="-0" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0012" x="1" y="699" width="264" height="260" rotated="true" frameX="-5" frameY="-0" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiIdle0013" x="1" y="699" width="264" height="260" rotated="true" frameX="-5" frameY="-0" frameWidth="265" frameHeight="264"/>
+	<SubTexture name="LuigiLeft0000" x="350" y="204" width="346" height="245" frameX="-0" frameY="-6" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0001" x="1" y="201" width="346" height="241" frameX="-1" frameY="-10" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0002" x="1" y="201" width="346" height="241" frameX="-1" frameY="-10" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0003" x="699" y="204" width="311" height="250" frameX="-38" frameY="-1" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0004" x="699" y="204" width="311" height="250" frameX="-38" frameY="-1" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0005" x="1013" y="204" width="306" height="251" frameX="-43" frameY="-0" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0006" x="1013" y="204" width="306" height="251" frameX="-43" frameY="-0" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0007" x="1" y="445" width="305" height="251" frameX="-44" frameY="-0" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0008" x="1" y="445" width="305" height="251" frameX="-44" frameY="-0" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0009" x="1" y="445" width="305" height="251" frameX="-44" frameY="-0" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0010" x="1" y="445" width="305" height="251" frameX="-44" frameY="-0" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0011" x="1" y="445" width="305" height="251" frameX="-44" frameY="-0" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0012" x="1" y="445" width="305" height="251" frameX="-44" frameY="-0" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiLeft0013" x="1" y="445" width="305" height="251" frameX="-44" frameY="-0" frameWidth="349" frameHeight="251"/>
+	<SubTexture name="LuigiRight0000" x="1089" y="721" width="289" height="274" frameX="-1" frameY="-5" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0001" x="1" y="977" width="279" height="274" rotated="true" frameX="-0" frameY="-0" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0002" x="1" y="977" width="279" height="274" rotated="true" frameX="-0" frameY="-0" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0003" x="811" y="720" width="275" height="271" rotated="true" frameX="-0" frameY="-4" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0004" x="811" y="720" width="275" height="271" rotated="true" frameX="-0" frameY="-4" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0005" x="534" y="718" width="274" height="270" rotated="true" frameX="-0" frameY="-5" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0006" x="534" y="718" width="274" height="270" rotated="true" frameX="-0" frameY="-5" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0007" x="534" y="718" width="274" height="270" rotated="true" frameX="-0" frameY="-5" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0008" x="534" y="718" width="274" height="270" rotated="true" frameX="-0" frameY="-5" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0009" x="534" y="718" width="274" height="270" rotated="true" frameX="-0" frameY="-5" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0010" x="534" y="718" width="274" height="270" rotated="true" frameX="-0" frameY="-5" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiRight0011" x="534" y="718" width="274" height="270" rotated="true" frameX="-0" frameY="-5" frameWidth="290" frameHeight="279"/>
+	<SubTexture name="LuigiUp0000" x="283" y="991" width="418" height="350" rotated="true" frameX="-16" frameY="-0" frameWidth="367" frameHeight="418"/>
+	<SubTexture name="LuigiUp0001" x="704" y="998" width="410" height="352" rotated="true" frameX="-15" frameY="-8" frameWidth="367" frameHeight="418"/>
+	<SubTexture name="LuigiUp0002" x="704" y="998" width="410" height="352" rotated="true" frameX="-15" frameY="-8" frameWidth="367" frameHeight="418"/>
+	<SubTexture name="LuigiUp0003" x="1" y="1344" width="406" height="362" rotated="true" frameX="-5" frameY="-12" frameWidth="367" frameHeight="418"/>
+	<SubTexture name="LuigiUp0004" x="1" y="1344" width="406" height="362" rotated="true" frameX="-5" frameY="-12" frameWidth="367" frameHeight="418"/>
+	<SubTexture name="LuigiUp0005" x="410" y="1353" width="403" height="367" rotated="true" frameX="-0" frameY="-15" frameWidth="367" frameHeight="418"/>
+	<SubTexture name="LuigiUp0006" x="410" y="1353" width="403" height="367" rotated="true" frameX="-0" frameY="-15" frameWidth="367" frameHeight="418"/>
+	<SubTexture name="LuigiUp0007" x="816" y="1353" width="403" height="367" rotated="true" frameX="-0" frameY="-15" frameWidth="367" frameHeight="418"/>
+	<SubTexture name="LuigiUp0008" x="816" y="1353" width="403" height="367" rotated="true" frameX="-0" frameY="-15" frameWidth="367" frameHeight="418"/>
+	<SubTexture name="LuigiUp0009" x="816" y="1353" width="403" height="367" rotated="true" frameX="-0" frameY="-15" frameWidth="367" frameHeight="418"/>
+</TextureAtlas>

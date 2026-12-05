@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Mario_Stanley.png" width="981" height="1015">
+	<SubTexture name="stanley down0000" x="149" y="704" width="139" height="121" frameX="-0" frameY="-0" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0001" x="795" y="188" width="134" height="120" frameX="-3" frameY="-0" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0002" x="824" y="1" width="130" height="120" frameX="-6" frameY="-0" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0003" x="655" y="718" width="123" height="119" frameX="-11" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0004" x="655" y="718" width="123" height="119" frameX="-11" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0005" x="487" y="732" width="121" height="114" rotated="true" frameX="-18" frameY="-0" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0006" x="487" y="732" width="121" height="114" rotated="true" frameX="-18" frameY="-0" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0007" x="781" y="718" width="118" height="119" frameX="-15" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0008" x="781" y="718" width="118" height="119" frameX="-15" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0009" x="781" y="718" width="118" height="119" frameX="-15" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0010" x="781" y="718" width="118" height="119" frameX="-15" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0011" x="781" y="718" width="118" height="119" frameX="-15" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0012" x="781" y="718" width="118" height="119" frameX="-15" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0013" x="781" y="718" width="118" height="119" frameX="-15" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley down0014" x="781" y="718" width="118" height="119" frameX="-15" frameY="-1" frameWidth="139" frameHeight="121"/>
+	<SubTexture name="stanley idle left0000" x="291" y="757" width="162" height="85" rotated="true" frameX="-0" frameY="-8" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0001" x="1" y="754" width="83" height="161" frameX="-1" frameY="-9" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0002" x="1" y="754" width="83" height="161" frameX="-1" frameY="-9" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0003" x="173" y="926" width="164" height="76" rotated="true" frameX="-4" frameY="-6" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0004" x="173" y="926" width="164" height="76" rotated="true" frameX="-4" frameY="-6" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0005" x="784" y="855" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0006" x="784" y="855" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0007" x="902" y="682" width="78" height="170" frameX="-3" frameY="-0" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0008" x="251" y="845" width="170" height="78" rotated="true" frameX="-3" frameY="-0" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0009" x="597" y="921" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0010" x="597" y="921" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0011" x="597" y="921" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0012" x="597" y="921" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0013" x="597" y="921" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle left0014" x="597" y="921" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0000" x="827" y="517" width="85" height="162" frameX="-0" frameY="-8" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0001" x="87" y="828" width="161" height="83" rotated="true" frameX="-1" frameY="-9" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0002" x="87" y="828" width="161" height="83" rotated="true" frameX="-1" frameY="-9" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0003" x="340" y="930" width="164" height="76" rotated="true" frameX="-4" frameY="-6" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0004" x="340" y="930" width="164" height="76" rotated="true" frameX="-4" frameY="-6" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0005" x="769" y="936" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0006" x="769" y="936" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0007" x="611" y="840" width="170" height="78" rotated="true" frameX="-3" frameY="-0" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0008" x="424" y="849" width="170" height="78" rotated="true" frameX="-3" frameY="-0" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0009" x="1" y="918" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0010" x="1" y="918" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0011" x="1" y="918" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0012" x="1" y="918" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0013" x="1" y="918" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley idle right0014" x="1" y="918" width="169" height="78" rotated="true" frameX="-3" frameY="-1" frameWidth="85" frameHeight="170"/>
+	<SubTexture name="stanley left0000" x="1" y="1" width="172" height="191" frameX="-2" frameY="-0" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0001" x="326" y="1" width="171" height="188" frameX="-3" frameY="-3" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0002" x="460" y="192" width="169" height="186" frameX="-5" frameY="-5" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0003" x="500" y="1" width="168" height="184" frameX="-7" frameY="-7" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0004" x="500" y="1" width="168" height="184" frameX="-7" frameY="-7" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0005" x="632" y="188" width="160" height="176" frameX="-16" frameY="-15" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0006" x="632" y="188" width="160" height="176" frameX="-16" frameY="-15" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0007" x="616" y="381" width="162" height="180" frameX="-13" frameY="-11" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0008" x="616" y="381" width="162" height="180" frameX="-13" frameY="-11" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0009" x="616" y="381" width="162" height="180" frameX="-13" frameY="-11" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0010" x="616" y="381" width="162" height="180" frameX="-13" frameY="-11" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0011" x="616" y="381" width="162" height="180" frameX="-13" frameY="-11" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0012" x="616" y="381" width="162" height="180" frameX="-13" frameY="-11" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0013" x="616" y="381" width="162" height="180" frameX="-13" frameY="-11" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley left0014" x="616" y="381" width="162" height="180" frameX="-13" frameY="-11" frameWidth="176" frameHeight="191"/>
+	<SubTexture name="stanley right0000" x="440" y="381" width="173" height="177" frameX="-1" frameY="-5" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0001" x="1" y="373" width="168" height="182" frameX="-1" frameY="-0" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0002" x="172" y="525" width="166" height="176" frameX="-0" frameY="-7" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0003" x="487" y="564" width="165" height="165" frameX="-0" frameY="-18" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0004" x="487" y="564" width="165" height="165" frameX="-0" frameY="-18" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0005" x="781" y="367" width="169" height="147" frameX="-0" frameY="-36" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0006" x="781" y="367" width="169" height="147" frameX="-0" frameY="-36" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0007" x="655" y="564" width="169" height="151" frameX="-0" frameY="-33" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0008" x="655" y="564" width="169" height="151" frameX="-0" frameY="-33" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0009" x="655" y="564" width="169" height="151" frameX="-0" frameY="-33" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0010" x="655" y="564" width="169" height="151" frameX="-0" frameY="-33" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0011" x="655" y="564" width="169" height="151" frameX="-0" frameY="-33" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0012" x="655" y="564" width="169" height="151" frameX="-0" frameY="-33" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0013" x="655" y="564" width="169" height="151" frameX="-0" frameY="-33" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley right0014" x="655" y="564" width="169" height="151" frameX="-0" frameY="-33" frameWidth="174" frameHeight="184"/>
+	<SubTexture name="stanley up0000" x="229" y="226" width="228" height="141" rotated="true" frameX="-6" frameY="-0" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0001" x="1" y="226" width="225" height="144" rotated="true" frameX="-4" frameY="-3" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0002" x="176" y="1" width="147" height="222" frameX="-3" frameY="-6" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0003" x="229" y="370" width="208" height="152" rotated="true" frameX="-0" frameY="-20" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0004" x="229" y="370" width="208" height="152" rotated="true" frameX="-0" frameY="-20" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0005" x="671" y="1" width="150" height="184" frameX="-1" frameY="-44" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0006" x="671" y="1" width="150" height="184" frameX="-1" frameY="-44" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0007" x="1" y="558" width="145" height="193" frameX="-4" frameY="-35" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0008" x="1" y="558" width="145" height="193" frameX="-4" frameY="-35" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0009" x="341" y="561" width="143" height="193" frameX="-5" frameY="-35" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0010" x="341" y="561" width="143" height="193" frameX="-5" frameY="-35" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0011" x="341" y="561" width="143" height="193" frameX="-5" frameY="-35" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0012" x="341" y="561" width="143" height="193" frameX="-5" frameY="-35" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0013" x="341" y="561" width="143" height="193" frameX="-5" frameY="-35" frameWidth="152" frameHeight="228"/>
+	<SubTexture name="stanley up0014" x="341" y="561" width="143" height="193" frameX="-5" frameY="-35" frameWidth="152" frameHeight="228"/>
+</TextureAtlas>

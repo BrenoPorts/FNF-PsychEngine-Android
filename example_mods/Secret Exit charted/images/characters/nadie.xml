@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="BF_AllStars_DEAD_Assets.png">
+<SubTexture name="BF dies0000" x="0" y="0" width="200" height="214" frameX="0" frameY="0" frameWidth="200" frameHeight="214" />
+<SubTexture name="BF Dead confirm0000" x="400" y="0" width="198" height="195" frameX="-2" frameY="-12" frameWidth="200" frameHeight="214" />
+<SubTexture name="BF Dead Loop0000" x="200" y="0" width="200" height="210" frameX="0" frameY="-4" frameWidth="200" frameHeight="214" />
+</TextureAtlas>

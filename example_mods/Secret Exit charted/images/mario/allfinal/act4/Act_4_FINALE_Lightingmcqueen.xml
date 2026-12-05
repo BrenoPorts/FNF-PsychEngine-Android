@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Act_4_FINALE_Lightingmcqueen.png">
+<SubTexture name="line0000" x="0" y="0" width="92" height="108" frameX="-3" frameY="0" frameWidth="97" frameHeight="108" />
+<SubTexture name="line0001" x="92" y="0" width="92" height="108" frameX="-2" frameY="0" frameWidth="97" frameHeight="108" />
+<SubTexture name="line0002" x="184" y="0" width="90" height="108" frameX="-3" frameY="0" frameWidth="97" frameHeight="108" />
+</TextureAtlas>

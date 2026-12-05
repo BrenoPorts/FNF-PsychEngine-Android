@@ -2,14 +2,14 @@ name: Android Build
 
 on:
   push:
-    branches: [apk-only]
+    branches: [secret-exit]
     paths-ignore:
       - '**.md'
       - 'docs/**'
       - '.github/ISSUE_TEMPLATE/**'
       - '.github/PULL_REQUEST_TEMPLATE/**'
   pull_request:
-    branches: [apk-only]
+    branches: [secret-exit]
   workflow_dispatch:
     inputs:
       build-type:
@@ -157,14 +157,15 @@ jobs:
           workspaces: tools/optimizer/core -> target
           shared-key: funkin-optimizer
 
-      - name: Setup ffmpeg
+      - name: Setup media tools
         if: github.event.inputs.optimize-assets != 'false'
         run: |
-          if ! command -v ffmpeg > /dev/null 2>&1; then
+          if ! command -v ffmpeg > /dev/null 2>&1 || ! command -v pngquant > /dev/null 2>&1; then
             sudo apt-get update -qq
-            sudo apt-get install -y -qq ffmpeg > /dev/null
+            sudo apt-get install -y -qq ffmpeg pngquant > /dev/null
           fi
           ffmpeg -hide_banner -encoders | grep -E 'libvorbis|libx264'
+          pngquant --version
 
       - name: Build optimizer core
         if: github.event.inputs.optimize-assets != 'false'
@@ -282,9 +283,9 @@ jobs:
           COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           SHORT_SHA="${GITHUB_SHA::7}"
-          echo "tag=apk-only-build-${GITHUB_RUN_NUMBER}-${SHORT_SHA}" >> "$GITHUB_OUTPUT"
-          echo "name=APK Only Build #${GITHUB_RUN_NUMBER} (${SHORT_SHA})" >> "$GITHUB_OUTPUT"
-          mv dist/PsychEngine.apk "dist/PsychEngine-apk-only-${SHORT_SHA}.apk"
+          echo "tag=secret-exit-build-${GITHUB_RUN_NUMBER}-${SHORT_SHA}" >> "$GITHUB_OUTPUT"
+          echo "name=Secret Exit Build #${GITHUB_RUN_NUMBER} (${SHORT_SHA})" >> "$GITHUB_OUTPUT"
+          mv dist/PsychEngine.apk "dist/SecretExit-${SHORT_SHA}.apk"
           {
             echo "Automatic pre-release for commit [\`${SHORT_SHA}\`](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA})."
             echo

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="StoryMadness.png">
+<SubTexture name="Idle0000" x="0" y="0" width="376" height="629" frameX="-28" frameY="-6" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0001" x="376" y="0" width="369" height="632" frameX="-35" frameY="-3" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0002" x="376" y="0" width="369" height="632" frameX="-35" frameY="-3" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0003" x="745" y="0" width="360" height="635" frameX="-42" frameY="0" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0004" x="745" y="0" width="360" height="635" frameX="-42" frameY="0" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0005" x="1105" y="0" width="358" height="635" frameX="-39" frameY="0" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0006" x="1105" y="0" width="358" height="635" frameX="-39" frameY="0" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0007" x="0" y="635" width="360" height="634" frameX="-29" frameY="-1" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0008" x="0" y="635" width="360" height="634" frameX="-29" frameY="-1" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0009" x="360" y="635" width="376" height="627" frameX="-19" frameY="-8" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0010" x="360" y="635" width="376" height="627" frameX="-19" frameY="-8" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0011" x="736" y="635" width="393" height="616" frameX="-4" frameY="-19" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0012" x="736" y="635" width="393" height="616" frameX="-4" frameY="-19" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0013" x="1129" y="635" width="398" height="619" frameX="0" frameY="-16" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0014" x="1129" y="635" width="398" height="619" frameX="0" frameY="-16" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0015" x="0" y="1269" width="392" height="624" frameX="-4" frameY="-11" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0016" x="0" y="1269" width="392" height="624" frameX="-4" frameY="-11" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0017" x="392" y="1269" width="389" height="624" frameX="-7" frameY="-11" frameWidth="404" frameHeight="635" />
+<SubTexture name="Idle0018" x="392" y="1269" width="389" height="624" frameX="-7" frameY="-11" frameWidth="404" frameHeight="635" />
+</TextureAtlas>

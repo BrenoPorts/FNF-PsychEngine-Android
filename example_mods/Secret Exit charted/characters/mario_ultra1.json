@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Ultra M idle"
+		},
+		{
+			"offsets": [
+				845,
+				-27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Ultra M left"
+		},
+		{
+			"offsets": [
+				428,
+				62
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Ultra M right"
+		},
+		{
+			"offsets": [
+				493,
+				-219
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Ultra M down"
+		},
+		{
+			"offsets": [
+				531,
+				441
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Ultra M up"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Ultra_M1_Assets",
+	"position": [
+		280,
+		-290
+	],
+	"healthicon": "ultram",
+	"flip_x": false,
+	"healthbar_colors": [
+		208,
+		37,
+		55
+	],
+	"camera_position": [
+		-560,
+		-310
+	],
+	"sing_duration": 4,
+	"scale": 7.4,
+	"_editor_isPlayer": false
+}

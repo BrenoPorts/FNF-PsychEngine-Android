@@ -1,0 +1,135 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				51,
+				115
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "GFMissLeft"
+		},
+		{
+			"offsets": [
+				-90,
+				137
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "GFMissUp"
+		},
+		{
+			"offsets": [
+				-106,
+				118
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "GFMissRight"
+		},
+		{
+			"offsets": [
+				-16,
+				75
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "GFDown"
+		},
+		{
+			"offsets": [
+				-17,
+				108
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "GFMissDown"
+		},
+		{
+			"offsets": [
+				49,
+				99
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "GFLeft"
+		},
+		{
+			"offsets": [
+				-76,
+				137
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "GFUp"
+		},
+		{
+			"offsets": [
+				-105,
+				107
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "GFRight"
+		},
+		{
+			"offsets": [
+				-52,
+				106
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "GFIdle"
+		},
+		{
+			"offsets": [
+				14,
+				119
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "dodge",
+			"indices": [],
+			"name": "GF Dodge"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/ASendGF",
+	"position": [
+		150,
+		480
+	],
+	"healthicon": "endgirl",
+	"flip_x": true,
+	"healthbar_colors": [
+		58,
+		58,
+		58
+	],
+	"camera_position": [
+		200,
+		-270
+	],
+	"sing_duration": 4,
+	"scale": 4,
+	"_editor_isPlayer": true
+}

@@ -235,10 +235,16 @@ def run_python(jobs, settings):
 def merge_reports(reports):
     totals = {"files": 0, "optimized": 0, "cached": 0, "unchanged": 0, "skipped": 0, "failed": 0, "before": 0, "after": 0}
     files = []
+    sizes = {}
     for report in reports:
         files += report["files"]
-        for key in totals:
+        for key in ("files", "optimized", "cached", "unchanged", "skipped", "failed"):
             totals[key] += report["totals"].get(key, 0)
+        for entry in report["files"]:
+            first = sizes.get(entry["path"])
+            sizes[entry["path"]] = (first[0] if first else entry["before"], entry["after"])
+    totals["before"] = sum(before for before, _ in sizes.values())
+    totals["after"] = sum(after for _, after in sizes.values())
     return {
         "engine": "+".join(report["engine"] for report in reports),
         "elapsed_ms": sum(report["elapsed_ms"] for report in reports),
@@ -321,6 +327,14 @@ def main():
         "write": not args.dry_run,
     }
 
+    quantize_config = media.resolve_settings(config)["pngquant"]
+    quantize_jobs = []
+    if quantize_config.get("enabled") and not args.no_media:
+        if media.quantize_available():
+            quantize_jobs = [{"path": job["path"], "kind": "pngquant"} for job in jobs if job["kind"] == "png"]
+        else:
+            print("pngquant not found, skipping PNG quantization")
+
     core_jobs = [job for job in jobs if job["kind"] in CORE_KINDS]
     media_jobs = [] if args.no_media else [job for job in jobs if job["kind"] in media.MEDIA_KINDS]
     if media_jobs and not media.available():
@@ -335,6 +349,10 @@ def main():
     print(f"optimizing {len(core_jobs) + len(media_jobs)} files from {', '.join(target['path'] for target in targets)}")
     reports = []
     code = 0
+    if quantize_jobs:
+        quantize_report, quantize_code = media.run(REPO_ROOT, quantize_jobs, config, cache, args.threads, settings["write"])
+        reports.append(quantize_report)
+        code = max(code, quantize_code)
     if core_jobs:
         binary = None if args.python_only else find_binary(not args.no_build)
         if binary is not None:

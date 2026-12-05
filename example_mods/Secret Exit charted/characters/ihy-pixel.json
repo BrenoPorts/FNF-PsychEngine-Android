@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-55,
+				86
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "LuigiDown"
+		},
+		{
+			"offsets": [
+				-55,
+				86
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "LuigiLeft"
+		},
+		{
+			"offsets": [
+				-55,
+				86
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "LuigiUp"
+		},
+		{
+			"offsets": [
+				-55,
+				86
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "LuigiRight"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-55,
+				86
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "LuigiIdle",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/ihyP",
+	"position": [
+		-70,
+		530
+	],
+	"healthicon": "luigiH2",
+	"flip_x": false,
+	"healthbar_colors": [
+		20,
+		180,
+		0
+	],
+	"camera_position": [
+		-160,
+		-330
+	],
+	"sing_duration": 4,
+	"scale": 4.3,
+	"_editor_isPlayer": false
+}

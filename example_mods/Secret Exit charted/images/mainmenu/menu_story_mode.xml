@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="MM_Menu_Assets_FINAL.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="story_mode basic0000" x="1371" y="172" width="303" height="304" frameX = "300" frameY = "-200" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode white0000" x="0" y="486" width="303" height="304" frameX = "300" frameY = "-200" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode white0001" x="0" y="486" width="303" height="304" frameX = "300" frameY = "-200" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode white0002" x="313" y="486" width="303" height="304" frameX = "300" frameY = "-200" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode white0003" x="313" y="486" width="303" height="304" frameX = "300" frameY = "-200" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode white0004" x="626" y="486" width="303" height="304" frameX = "300" frameY = "-200" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode white0005" x="626" y="486" width="303" height="304" frameX = "300" frameY = "-200" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode white0006" x="939" y="486" width="303" height="304" frameX = "300" frameY = "-200" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode white0007" x="939" y="486" width="303" height="304" frameX = "300" frameY = "-200" frameWidth = "303" frameHeight = "304"/>
+
+	<SubTexture name="story_mode idle0000" x="1371" y="172" width="303" height="304" frameX = "300" frameY = "-100" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode selected0000" x="0" y="486" width="303" height="304" frameX = "300" frameY = "-100" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode selected0001" x="0" y="486" width="303" height="304" frameX = "300" frameY = "-100" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode selected0002" x="313" y="486" width="303" height="304" frameX = "300" frameY = "-100" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode selected0003" x="313" y="486" width="303" height="304" frameX = "300" frameY = "-100" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode selected0004" x="626" y="486" width="303" height="304" frameX = "300" frameY = "-100" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode selected0005" x="626" y="486" width="303" height="304" frameX = "300" frameY = "-100" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode selected0006" x="939" y="486" width="303" height="304" frameX = "300" frameY = "-100" frameWidth = "303" frameHeight = "304"/>
+	<SubTexture name="story_mode selected0007" x="939" y="486" width="303" height="304" frameX = "300" frameY = "-100" frameWidth = "303" frameHeight = "304"/>
+</TextureAtlas>

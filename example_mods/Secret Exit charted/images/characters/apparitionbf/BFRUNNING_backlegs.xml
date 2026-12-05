@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="BFRUNNING_backlegs.png">
+<SubTexture name="back0000" x="209" y="221" width="181" height="190" frameX="-37" frameY="-1" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0001" x="209" y="221" width="181" height="190" frameX="-37" frameY="-1" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0002" x="356" y="442" width="165" height="153" frameX="-53" frameY="0" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0003" x="356" y="442" width="165" height="153" frameX="-53" frameY="0" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0004" x="648" y="153" width="165" height="144" frameX="-53" frameY="-22" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0005" x="648" y="441" width="163" height="140" frameX="-55" frameY="-26" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0006" x="0" y="602" width="171" height="150" frameX="-47" frameY="-26" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0007" x="342" y="602" width="171" height="147" frameX="-47" frameY="-29" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0008" x="0" y="442" width="178" height="160" frameX="-40" frameY="-30" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0009" x="0" y="442" width="178" height="160" frameX="-40" frameY="-30" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0010" x="0" y="0" width="219" height="221" frameX="-68" frameY="-31" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0011" x="0" y="0" width="219" height="221" frameX="-68" frameY="-31" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0012" x="219" y="0" width="210" height="221" frameX="-68" frameY="-30" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0013" x="219" y="0" width="210" height="221" frameX="-68" frameY="-30" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0014" x="390" y="221" width="177" height="190" frameX="-68" frameY="-1" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0015" x="390" y="221" width="177" height="190" frameX="-68" frameY="-1" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0016" x="648" y="0" width="166" height="153" frameX="-68" frameY="0" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0017" x="648" y="0" width="166" height="153" frameX="-68" frameY="0" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0018" x="648" y="297" width="166" height="144" frameX="-68" frameY="-22" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0019" x="814" y="0" width="163" height="140" frameX="-68" frameY="-26" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0020" x="171" y="602" width="171" height="150" frameX="-68" frameY="-26" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0021" x="513" y="602" width="171" height="147" frameX="-68" frameY="-29" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0022" x="178" y="442" width="178" height="160" frameX="-68" frameY="-30" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0023" x="178" y="442" width="178" height="160" frameX="-68" frameY="-30" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0024" x="429" y="0" width="219" height="221" frameX="0" frameY="-31" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0025" x="429" y="0" width="219" height="221" frameX="0" frameY="-31" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0026" x="0" y="221" width="209" height="221" frameX="-9" frameY="-30" frameWidth="287" frameHeight="252" />
+<SubTexture name="back0027" x="0" y="221" width="209" height="221" frameX="-9" frameY="-30" frameWidth="287" frameHeight="252" />
+</TextureAtlas>

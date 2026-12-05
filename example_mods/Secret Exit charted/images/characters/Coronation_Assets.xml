@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Coronation_Assets.png" width="1549" height="1548">
+	<SubTexture name="PeachDown0000" x="481" y="817" width="240" height="176" rotated="true" frameX="-0" frameY="-14" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0001" x="234" y="994" width="239" height="178" rotated="true" frameX="-1" frameY="-13" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0002" x="476" y="996" width="241" height="178" rotated="true" frameX="-1" frameY="-11" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0003" x="991" y="1010" width="237" height="178" rotated="true" frameX="-4" frameY="-2" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0004" x="1231" y="1010" width="237" height="178" rotated="true" frameX="-4" frameY="-2" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0005" x="1197" y="830" width="237" height="177" rotated="true" frameX="-3" frameY="-0" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0006" x="1" y="987" width="230" height="177" rotated="true" frameX="-3" frameY="-7" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0007" x="1" y="987" width="230" height="177" rotated="true" frameX="-3" frameY="-7" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0008" x="247" y="815" width="231" height="176" rotated="true" frameX="-4" frameY="-5" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0009" x="247" y="815" width="231" height="176" rotated="true" frameX="-4" frameY="-5" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0010" x="724" y="826" width="231" height="176" rotated="true" frameX="-4" frameY="-5" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0011" x="724" y="826" width="231" height="176" rotated="true" frameX="-4" frameY="-5" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachDown0012" x="958" y="828" width="236" height="176" rotated="true" frameX="-4" frameY="-0" frameWidth="182" frameHeight="254"/>
+	<SubTexture name="PeachIdle0000" x="261" y="156" width="252" height="155" rotated="true" frameX="-0" frameY="-3" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0001" x="261" y="156" width="252" height="155" rotated="true" frameX="-0" frameY="-3" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0002" x="516" y="156" width="256" height="156" rotated="true" frameX="-0" frameY="-3" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0003" x="516" y="156" width="256" height="156" rotated="true" frameX="-0" frameY="-3" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0004" x="1" y="156" width="257" height="154" rotated="true" frameX="-2" frameY="-2" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0005" x="1" y="156" width="257" height="154" rotated="true" frameX="-2" frameY="-2" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0006" x="1" y="1" width="258" height="152" rotated="true" frameX="-3" frameY="-1" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0007" x="262" y="1" width="252" height="152" rotated="true" frameX="-3" frameY="-1" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0008" x="262" y="1" width="252" height="152" rotated="true" frameX="-3" frameY="-1" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0009" x="517" y="1" width="252" height="152" rotated="true" frameX="-2" frameY="-0" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0010" x="1030" y="1" width="255" height="153" rotated="true" frameX="-1" frameY="-0" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0011" x="1030" y="1" width="255" height="153" rotated="true" frameX="-1" frameY="-0" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0012" x="772" y="1" width="255" height="152" rotated="true" frameX="-1" frameY="-0" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0013" x="1288" y="1" width="255" height="153" rotated="true" frameX="-0" frameY="-0" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachIdle0014" x="1288" y="1" width="255" height="153" rotated="true" frameX="-0" frameY="-0" frameWidth="156" frameHeight="259"/>
+	<SubTexture name="PeachLeft0000" x="1002" y="654" width="253" height="171" frameX="-0" frameY="-11" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0001" x="486" y="645" width="256" height="169" frameX="-2" frameY="-15" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0002" x="745" y="654" width="254" height="169" frameX="-2" frameY="-15" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0003" x="770" y="484" width="256" height="167" frameX="-5" frameY="-15" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0004" x="1029" y="484" width="255" height="167" frameX="-5" frameY="-15" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0005" x="262" y="475" width="254" height="166" frameX="-13" frameY="-0" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0006" x="519" y="476" width="248" height="166" frameX="-13" frameY="-0" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0007" x="519" y="476" width="248" height="166" frameX="-13" frameY="-0" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0008" x="961" y="317" width="258" height="164" frameX="-12" frameY="-0" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0009" x="961" y="317" width="258" height="164" frameX="-12" frameY="-0" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0010" x="1222" y="317" width="260" height="164" frameX="-12" frameY="-0" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0011" x="1222" y="317" width="260" height="164" frameX="-12" frameY="-0" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachLeft0012" x="1" y="474" width="258" height="164" frameX="-12" frameY="-0" frameWidth="272" frameHeight="184"/>
+	<SubTexture name="PeachRight0000" x="249" y="644" width="234" height="168" frameX="-36" frameY="-11" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0001" x="1258" y="654" width="237" height="173" frameX="-33" frameY="-0" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0002" x="1" y="811" width="243" height="173" frameX="-27" frameY="-0" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0003" x="1287" y="484" width="244" height="167" frameX="-17" frameY="-1" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0004" x="1" y="641" width="245" height="167" frameX="-16" frameY="-1" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0005" x="775" y="156" width="243" height="157" frameX="-1" frameY="-8" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0006" x="1021" y="157" width="233" height="157" frameX="-11" frameY="-8" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0007" x="1021" y="157" width="233" height="157" frameX="-11" frameY="-8" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0008" x="1257" y="157" width="235" height="157" frameX="-7" frameY="-9" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0009" x="1" y="313" width="235" height="157" frameX="-7" frameY="-9" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0010" x="239" y="314" width="236" height="157" frameX="-6" frameY="-9" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0011" x="478" y="315" width="236" height="157" frameX="-6" frameY="-9" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachRight0012" x="717" y="316" width="241" height="157" frameX="-1" frameY="-9" frameWidth="270" frameHeight="179"/>
+	<SubTexture name="PeachUp0000" x="1" y="1175" width="273" height="180" rotated="true" frameX="-2" frameY="-0" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0001" x="817" y="1191" width="270" height="182" rotated="true" frameX="-0" frameY="-3" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0002" x="1" y="1358" width="269" height="183" rotated="true" frameX="-0" frameY="-3" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0003" x="273" y="1360" width="264" height="187" rotated="true" frameX="-0" frameY="-18" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0004" x="273" y="1360" width="264" height="187" rotated="true" frameX="-0" frameY="-18" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0005" x="277" y="1177" width="268" height="180" rotated="true" frameX="-5" frameY="-24" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0006" x="548" y="1187" width="266" height="181" rotated="true" frameX="-5" frameY="-24" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0007" x="548" y="1187" width="266" height="181" rotated="true" frameX="-5" frameY="-24" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0008" x="720" y="1007" width="268" height="177" rotated="true" frameX="-8" frameY="-24" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0009" x="720" y="1007" width="268" height="177" rotated="true" frameX="-8" frameY="-24" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0010" x="1090" y="1191" width="268" height="182" rotated="true" frameX="-8" frameY="-24" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0011" x="1090" y="1191" width="268" height="182" rotated="true" frameX="-8" frameY="-24" frameWidth="195" frameHeight="292"/>
+	<SubTexture name="PeachUp0012" x="1361" y="1191" width="187" height="257" frameX="-8" frameY="-24" frameWidth="195" frameHeight="292"/>
+</TextureAtlas>

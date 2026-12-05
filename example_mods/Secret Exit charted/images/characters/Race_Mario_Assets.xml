@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Race_Mario_Assets.png" width="1363" height="1527">
+	<SubTexture name="RacistDown0000" x="1" y="1" width="269" height="159" frameX="-0" frameY="-7" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistDown0001" x="1089" y="662" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistDown0002" x="1" y="824" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistDown0003" x="273" y="827" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistDown0004" x="545" y="827" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistDown0005" x="817" y="828" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistDown0006" x="1089" y="831" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistDown0007" x="1" y="993" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistIdle0000" x="273" y="1" width="269" height="161" frameX="-0" frameY="-2" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0001" x="545" y="1" width="269" height="161" frameX="-0" frameY="-2" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0002" x="817" y="1" width="269" height="161" frameX="-0" frameY="-2" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0003" x="1089" y="1" width="269" height="161" frameX="-0" frameY="-2" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0004" x="1" y="163" width="269" height="161" frameX="-0" frameY="-2" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0005" x="273" y="165" width="269" height="161" frameX="-0" frameY="-2" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0006" x="821" y="165" width="269" height="162" frameX="-0" frameY="-1" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0007" x="1093" y="165" width="269" height="162" frameX="-0" frameY="-1" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0008" x="1" y="327" width="269" height="162" frameX="-0" frameY="-1" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0009" x="273" y="329" width="269" height="163" frameX="-0" frameY="-0" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0010" x="545" y="329" width="269" height="163" frameX="-0" frameY="-0" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0011" x="817" y="330" width="269" height="163" frameX="-0" frameY="-0" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0012" x="1089" y="330" width="269" height="163" frameX="-0" frameY="-0" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0013" x="1" y="492" width="269" height="163" frameX="-0" frameY="-0" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0014" x="273" y="495" width="269" height="163" frameX="-0" frameY="-0" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistIdle0015" x="545" y="495" width="269" height="163" frameX="-0" frameY="-0" frameWidth="269" frameHeight="163"/>
+	<SubTexture name="RacistLeft0000" x="545" y="165" width="273" height="161" frameX="-0" frameY="-2" frameWidth="273" frameHeight="163"/>
+	<SubTexture name="RacistLeft0001" x="817" y="496" width="269" height="163" frameX="-3" frameY="-0" frameWidth="273" frameHeight="163"/>
+	<SubTexture name="RacistLeft0002" x="1089" y="496" width="269" height="163" frameX="-3" frameY="-0" frameWidth="273" frameHeight="163"/>
+	<SubTexture name="RacistLeft0003" x="1" y="658" width="269" height="163" frameX="-3" frameY="-0" frameWidth="273" frameHeight="163"/>
+	<SubTexture name="RacistLeft0004" x="273" y="661" width="269" height="163" frameX="-3" frameY="-0" frameWidth="273" frameHeight="163"/>
+	<SubTexture name="RacistLeft0005" x="545" y="661" width="269" height="163" frameX="-3" frameY="-0" frameWidth="273" frameHeight="163"/>
+	<SubTexture name="RacistLeft0006" x="817" y="662" width="269" height="163" frameX="-3" frameY="-0" frameWidth="273" frameHeight="163"/>
+	<SubTexture name="RacistRight0000" x="273" y="996" width="265" height="166" frameX="-2" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistRight0001" x="541" y="996" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistRight0002" x="813" y="997" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistRight0003" x="1085" y="1000" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistRight0004" x="1" y="1162" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistRight0005" x="273" y="1165" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistRight0006" x="545" y="1166" width="269" height="166" frameX="-0" frameY="-0" frameWidth="269" frameHeight="166"/>
+	<SubTexture name="RacistUp0000" x="1089" y="1346" width="269" height="180" frameX="-0" frameY="-0" frameWidth="269" frameHeight="181"/>
+	<SubTexture name="RacistUp0001" x="545" y="1335" width="269" height="175" frameX="-0" frameY="-6" frameWidth="269" frameHeight="181"/>
+	<SubTexture name="RacistUp0002" x="817" y="1346" width="269" height="175" frameX="-0" frameY="-6" frameWidth="269" frameHeight="181"/>
+	<SubTexture name="RacistUp0003" x="817" y="1169" width="269" height="174" frameX="-0" frameY="-7" frameWidth="269" frameHeight="181"/>
+	<SubTexture name="RacistUp0004" x="1089" y="1169" width="269" height="174" frameX="-0" frameY="-7" frameWidth="269" frameHeight="181"/>
+	<SubTexture name="RacistUp0005" x="1" y="1331" width="269" height="174" frameX="-0" frameY="-7" frameWidth="269" frameHeight="181"/>
+	<SubTexture name="RacistUp0006" x="273" y="1334" width="269" height="174" frameX="-0" frameY="-7" frameWidth="269" frameHeight="181"/>
+</TextureAtlas>

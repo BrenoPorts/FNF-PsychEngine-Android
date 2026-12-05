@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="mashedmario_dialogue.png" width="2042" height="2195">
+	<SubTexture name="mario dialogue0175" x="373" y="1" width="366" height="327" rotated="true" frameX="-10" frameY="-15" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0176" x="1" y="1" width="369" height="319" rotated="true" frameX="-19" frameY="-12" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0177" x="1" y="1" width="369" height="319" rotated="true" frameX="-19" frameY="-12" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0178" x="1" y="323" width="357" height="319" rotated="true" frameX="-27" frameY="-24" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0179" x="1" y="323" width="357" height="319" rotated="true" frameX="-27" frameY="-24" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0180" x="1060" y="1206" width="346" height="239" rotated="true" frameX="-108" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0181" x="1060" y="1206" width="346" height="239" rotated="true" frameX="-108" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0182" x="707" y="1444" width="346" height="238" rotated="true" frameX="-108" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0183" x="707" y="1444" width="346" height="238" rotated="true" frameX="-108" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0184" x="354" y="1537" width="346" height="237" rotated="true" frameX="-108" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0185" x="354" y="1537" width="346" height="237" rotated="true" frameX="-108" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0186" x="1052" y="1688" width="345" height="239" rotated="true" frameX="-109" frameY="-36" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0187" x="1052" y="1688" width="345" height="239" rotated="true" frameX="-109" frameY="-36" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0188" x="829" y="1930" width="340" height="237" rotated="true" frameX="-110" frameY="-41" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0189" x="829" y="1930" width="340" height="237" rotated="true" frameX="-110" frameY="-41" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0190" x="1172" y="1930" width="340" height="236" rotated="true" frameX="-109" frameY="-41" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0191" x="1172" y="1930" width="340" height="236" rotated="true" frameX="-109" frameY="-41" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0192" x="482" y="1930" width="344" height="237" rotated="true" frameX="-109" frameY="-37" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0193" x="482" y="1930" width="344" height="237" rotated="true" frameX="-109" frameY="-37" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0194" x="1" y="1609" width="346" height="236" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0195" x="1" y="1609" width="346" height="236" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0196" x="1" y="1848" width="236" height="346" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0197" x="1" y="1848" width="236" height="346" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0198" x="240" y="1848" width="239" height="346" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0199" x="240" y="1848" width="239" height="346" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0200" x="1763" y="1410" width="238" height="346" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0201" x="1763" y="1410" width="238" height="346" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0202" x="1409" y="1446" width="346" height="236" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0203" x="1409" y="1446" width="346" height="236" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0204" x="1056" y="1448" width="346" height="237" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0205" x="1056" y="1448" width="346" height="237" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0206" x="703" y="1685" width="346" height="236" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0207" x="703" y="1685" width="346" height="236" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0208" x="1405" y="1685" width="346" height="236" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0209" x="1405" y="1685" width="346" height="236" rotated="true" frameX="-109" frameY="-35" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0210" x="1773" y="1060" width="239" height="347" frameX="-109" frameY="-34" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0211" x="1773" y="1060" width="239" height="347" frameX="-109" frameY="-34" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0212" x="1413" y="1205" width="347" height="238" rotated="true" frameX="-109" frameY="-34" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0213" x="742" y="1" width="350" height="238" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0214" x="1095" y="1" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0215" x="1095" y="1" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0216" x="1448" y="1" width="350" height="237" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0217" x="1448" y="1" width="350" height="237" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0218" x="1095" y="240" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0219" x="742" y="242" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0220" x="1801" y="1" width="237" height="350" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0221" x="1448" y="241" width="350" height="237" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0222" x="1095" y="479" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0223" x="1801" y="354" width="239" height="350" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0224" x="1448" y="481" width="350" height="240" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0225" x="1801" y="707" width="240" height="350" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0226" x="361" y="331" width="350" height="234" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0227" x="714" y="481" width="350" height="234" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0228" x="361" y="568" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0229" x="1" y="645" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0230" x="714" y="718" width="350" height="234" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0231" x="714" y="718" width="350" height="234" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0232" x="354" y="810" width="350" height="240" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0233" x="354" y="810" width="350" height="240" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0234" x="1" y="887" width="350" height="241" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0235" x="1" y="887" width="350" height="241" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0236" x="1067" y="721" width="350" height="241" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0237" x="1067" y="721" width="350" height="241" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0238" x="707" y="955" width="350" height="247" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0239" x="707" y="955" width="350" height="247" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0240" x="354" y="1053" width="350" height="241" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0241" x="354" y="1053" width="350" height="241" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0242" x="1" y="1131" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0243" x="1" y="1131" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0244" x="1420" y="724" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0245" x="1420" y="724" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0246" x="1420" y="963" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0247" x="1420" y="963" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0248" x="1060" y="965" width="350" height="238" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0249" x="1060" y="965" width="350" height="238" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0250" x="707" y="1205" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0251" x="707" y="1205" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0252" x="354" y="1297" width="350" height="237" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0253" x="354" y="1297" width="350" height="237" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0254" x="1" y="1370" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0255" x="1" y="1370" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0256" x="1420" y="724" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0257" x="1420" y="724" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0258" x="1420" y="963" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0259" x="1420" y="963" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0260" x="1060" y="965" width="350" height="238" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0261" x="1060" y="965" width="350" height="238" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0262" x="707" y="1205" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0263" x="707" y="1205" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0264" x="354" y="1297" width="350" height="237" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0265" x="354" y="1297" width="350" height="237" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0266" x="1" y="1370" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0267" x="1" y="1370" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0268" x="1420" y="724" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0269" x="1420" y="724" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0270" x="1420" y="963" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0271" x="1420" y="963" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0272" x="1060" y="965" width="350" height="238" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0273" x="1060" y="965" width="350" height="238" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0274" x="707" y="1205" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0275" x="707" y="1205" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0276" x="354" y="1297" width="350" height="237" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0277" x="354" y="1297" width="350" height="237" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0278" x="1" y="1370" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0279" x="1" y="1370" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0280" x="1420" y="724" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0281" x="1420" y="724" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0282" x="1420" y="963" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0283" x="1420" y="963" width="350" height="239" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0284" x="1060" y="965" width="350" height="238" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0285" x="1060" y="965" width="350" height="238" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0286" x="707" y="1205" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+	<SubTexture name="mario dialogue0287" x="707" y="1205" width="350" height="236" rotated="true" frameX="-109" frameY="-31" frameWidth="356" frameHeight="381"/>
+</TextureAtlas>

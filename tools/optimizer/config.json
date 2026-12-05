@@ -35,8 +35,8 @@
   "png_alpha": true,
   "audio": {
     "enabled": true,
-    "quality": 3,
-    "min_bitrate": 112000,
+    "quality": 1,
+    "min_bitrate": 88000,
     "min_saving": 0.05
   },
   "video": {
@@ -46,6 +46,12 @@
     "max_height": 720,
     "max_bitrate": 1000000,
     "audio_bitrate": "96k",
+    "min_saving": 0.05
+  },
+  "png_quantize": {
+    "enabled": true,
+    "quality": "70-95",
+    "speed": 3,
     "min_saving": 0.05
   }
 }

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="act2_static.png">
+<SubTexture name="act2stat0000" x="0" y="0" width="320" height="180" frameX="0" frameY="0" frameWidth="320" frameHeight="180" />
+<SubTexture name="act2stat0001" x="320" y="0" width="320" height="180" frameX="0" frameY="0" frameWidth="320" frameHeight="180" />
+<SubTexture name="act2stat0002" x="0" y="180" width="320" height="180" frameX="0" frameY="0" frameWidth="320" frameHeight="180" />
+<SubTexture name="act2stat0003" x="320" y="180" width="320" height="180" frameX="0" frameY="0" frameWidth="320" frameHeight="180" />
+</TextureAtlas>

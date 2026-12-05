@@ -1,0 +1,3 @@
+Makes the extta character do an animation
+value 1: Character
+value 2: animation

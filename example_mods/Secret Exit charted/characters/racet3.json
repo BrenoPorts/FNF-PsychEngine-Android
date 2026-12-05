@@ -1,0 +1,97 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				305,
+				14
+			],
+			"loop": false,
+			"fps": 30,
+			"anim": "idle",
+			"indices": [],
+			"name": "Racetraitors"
+		},
+		{
+			"offsets": [
+				305,
+				13
+			],
+			"indices": [
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52
+			],
+			"fps": 30,
+			"anim": "talk",
+			"loop": false,
+			"name": "Racetraitors"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Racetalk3",
+	"position": [
+		630,
+		365
+	],
+	"healthicon": "race2",
+	"flip_x": false,
+	"healthbar_colors": [
+		220,
+		13,
+		42
+	],
+	"camera_position": [
+		-800,
+		-310
+	],
+	"sing_duration": 4,
+	"scale": 4,
+	"_editor_isPlayer": false
+}

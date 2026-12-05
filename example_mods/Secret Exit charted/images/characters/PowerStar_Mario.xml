@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="PowerStar_Mario.png" width="1360" height="1890">
+	<SubTexture name="PowerDown0000" x="1035" y="1430" width="324" height="326" rotated="true" frameX="-19" frameY="-0" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0001" x="1035" y="1430" width="324" height="326" rotated="true" frameX="-19" frameY="-0" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0002" x="1009" y="1094" width="319" height="333" rotated="true" frameX="-10" frameY="-1" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0003" x="1009" y="1094" width="319" height="333" rotated="true" frameX="-10" frameY="-1" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0004" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0005" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0006" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0007" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0008" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0009" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0010" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0011" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0012" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0013" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0014" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0015" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0016" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0017" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0018" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0019" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0020" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0021" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0022" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerDown0023" x="794" y="774" width="342" height="313" frameX="-0" frameY="-5" frameWidth="345" frameHeight="324"/>
+	<SubTexture name="PowerIdle0000" x="1" y="1126" width="322" height="381" frameX="-13" frameY="-5" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0001" x="1" y="1126" width="322" height="381" frameX="-13" frameY="-5" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0002" x="405" y="771" width="386" height="320" rotated="true" frameX="-14" frameY="-0" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0003" x="405" y="771" width="386" height="320" rotated="true" frameX="-14" frameY="-0" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0004" x="1" y="803" width="385" height="320" rotated="true" frameX="-9" frameY="-1" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0005" x="1" y="803" width="385" height="320" rotated="true" frameX="-9" frameY="-1" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0006" x="1" y="803" width="385" height="320" rotated="true" frameX="-9" frameY="-1" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0007" x="326" y="1126" width="326" height="379" frameX="-1" frameY="-7" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0008" x="326" y="1126" width="326" height="379" frameX="-1" frameY="-7" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0009" x="326" y="1126" width="326" height="379" frameX="-1" frameY="-7" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0010" x="326" y="1126" width="326" height="379" frameX="-1" frameY="-7" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0011" x="1" y="1510" width="327" height="379" frameX="-0" frameY="-7" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0012" x="1" y="1510" width="327" height="379" frameX="-0" frameY="-7" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerIdle0013" x="1" y="1510" width="327" height="379" frameX="-0" frameY="-7" frameWidth="335" frameHeight="386"/>
+	<SubTexture name="PowerLeft0000" x="331" y="1508" width="341" height="377" rotated="true" frameX="-0" frameY="-16" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0001" x="331" y="1508" width="341" height="377" rotated="true" frameX="-0" frameY="-16" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0002" x="655" y="1094" width="351" height="373" rotated="true" frameX="-6" frameY="-6" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0003" x="655" y="1094" width="351" height="373" rotated="true" frameX="-6" frameY="-6" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0004" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0005" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0006" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0007" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0008" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0009" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0010" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0011" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0012" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0013" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0014" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0015" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0016" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0017" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0018" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0019" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0020" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0021" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0022" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerLeft0023" x="675" y="1470" width="357" height="366" rotated="true" frameX="-14" frameY="-0" frameWidth="380" frameHeight="357"/>
+	<SubTexture name="PowerRight0000" x="1" y="1" width="439" height="419" rotated="true" frameX="-1" frameY="-0" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0001" x="1" y="1" width="439" height="419" rotated="true" frameX="-1" frameY="-0" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0002" x="443" y="1" width="429" height="412" rotated="true" frameX="-1" frameY="-10" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0003" x="443" y="1" width="429" height="412" rotated="true" frameX="-1" frameY="-10" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0004" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0005" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0006" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0007" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0008" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0009" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0010" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0011" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0012" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0013" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0014" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0015" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0016" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0017" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0018" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0019" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0020" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0021" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0022" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerRight0023" x="875" y="1" width="422" height="404" rotated="true" frameX="-0" frameY="-17" frameWidth="420" frameHeight="439"/>
+	<SubTexture name="PowerUp0000" x="1" y="423" width="401" height="377" rotated="true" frameX="-0" frameY="-8" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0001" x="1" y="423" width="401" height="377" rotated="true" frameX="-0" frameY="-8" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0002" x="875" y="408" width="409" height="363" rotated="true" frameX="-16" frameY="-0" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0003" x="875" y="408" width="409" height="363" rotated="true" frameX="-16" frameY="-0" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0004" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0005" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0006" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0007" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0008" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0009" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0010" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0011" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0012" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0013" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0014" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0015" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0016" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0017" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0018" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0019" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0020" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0021" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0022" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+	<SubTexture name="PowerUp0023" x="443" y="416" width="408" height="352" rotated="true" frameX="-29" frameY="-1" frameWidth="381" frameHeight="409"/>
+</TextureAtlas>

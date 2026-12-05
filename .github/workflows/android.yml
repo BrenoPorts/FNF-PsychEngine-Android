@@ -33,7 +33,7 @@ concurrency:
 env:
   HAXE_VERSION: 4.3.7
   JAVA_VERSION: '17'
-  NDK_VERSION: r21e
+  NDK_VERSION: r27c
   CACHE_VERSION: v1
   APP_NAME: PsychEngine
   BUILD_TYPE: ${{ github.event.inputs.build-type || 'final' }}
@@ -112,7 +112,7 @@ jobs:
       - name: Install haxelibs
         if: steps.cache-haxelib.outputs.cache-hit != 'true'
         run: |
-          haxelib install hxcpp 4.3.2 --quiet --always
+          haxelib git hxcpp https://github.com/BrenninhoTools/hxcpp c9863fe3589e9c017efc03a40aa31f6338cc121a --quiet --always
           haxelib install lime 8.3.2 --quiet --always
           haxelib install openfl 9.5.2 --quiet --always
           haxelib install flixel 6.2.1 --quiet --always
@@ -129,6 +129,17 @@ jobs:
 
       - name: List haxelibs
         run: haxelib list
+
+      - name: Compile hxcpp tools
+        run: |
+          HXCPP="$(haxelib libpath hxcpp | head -n 1 | tr -d '\r')"
+          HXCPP="${HXCPP%/}"
+          if [ -f "$HXCPP/hxcpp.n" ] && [ -z "$(find "$HXCPP/tools/hxcpp" -name '*.hx' -newer "$HXCPP/hxcpp.n" -print -quit)" ]; then
+            echo "hxcpp tools are up to date"
+            exit 0
+          fi
+          cd "$HXCPP/tools/hxcpp"
+          haxe compile.hxml
 
       - name: Configure lime
         run: |
@@ -197,10 +208,10 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: .cache/hxcpp
-          key: hxcpp-android-${{ env.CACHE_VERSION }}-${{ env.BUILD_TYPE }}-${{ steps.keys.outputs.libs }}-${{ github.sha }}
+          key: hxcpp-android-${{ env.CACHE_VERSION }}-${{ env.NDK_VERSION }}-${{ env.BUILD_TYPE }}-${{ steps.keys.outputs.libs }}-${{ github.sha }}
           restore-keys: |
-            hxcpp-android-${{ env.CACHE_VERSION }}-${{ env.BUILD_TYPE }}-${{ steps.keys.outputs.libs }}-
-            hxcpp-android-${{ env.CACHE_VERSION }}-${{ env.BUILD_TYPE }}-
+            hxcpp-android-${{ env.CACHE_VERSION }}-${{ env.NDK_VERSION }}-${{ env.BUILD_TYPE }}-${{ steps.keys.outputs.libs }}-
+            hxcpp-android-${{ env.CACHE_VERSION }}-${{ env.NDK_VERSION }}-${{ env.BUILD_TYPE }}-
 
       - name: Build game
         run: |
@@ -212,7 +223,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: .cache/hxcpp
-          key: hxcpp-android-${{ env.CACHE_VERSION }}-${{ env.BUILD_TYPE }}-${{ steps.keys.outputs.libs }}-${{ github.sha }}
+          key: hxcpp-android-${{ env.CACHE_VERSION }}-${{ env.NDK_VERSION }}-${{ env.BUILD_TYPE }}-${{ steps.keys.outputs.libs }}-${{ github.sha }}
 
       - name: Sign APK
         env:

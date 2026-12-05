@@ -70,11 +70,31 @@ class NativeAssets
 		return name;
 	}
 
-	public static function getVideo(file:String):Dynamic
+	public static function getVideo(file:String):String
 	{
+		if (sys.FileSystem.exists(file))
+			return FileSystem.nativePath(file);
+
 		FileSystem.buildIndex();
-		if (!sys.FileSystem.exists(file) && ZipMods.exists(file))
-			return ZipMods.getBytes(file);
-		return file;
+		var bytes:Null<haxe.io.Bytes> = null;
+		if (ZipMods.exists(file))
+			bytes = ZipMods.getBytes(file);
+		else if (Assets.exists(file))
+			bytes = Assets.getBytes(file);
+		if (bytes == null)
+			return file;
+
+		var folder:String = haxe.io.Path.addTrailingSlash(lime.system.System.applicationStorageDirectory) + 'videos/';
+		var target:String = folder + haxe.crypto.Md5.encode(file) + '.' + haxe.io.Path.extension(file);
+		try
+		{
+			if (!sys.FileSystem.exists(folder))
+				sys.FileSystem.createDirectory(folder);
+			if (!sys.FileSystem.exists(target) || sys.FileSystem.stat(target).size != bytes.length)
+				sys.io.File.saveBytes(target, bytes);
+			return target;
+		}
+		catch (e:Dynamic)
+			return file;
 	}
 }

@@ -244,7 +244,7 @@ class Paths
 		{
 			var file:String = getPath(key, IMAGE, parentFolder, true);
 			#if mobile
-			bitmap = mobile.io.NativeAssets.getBitmap(file);
+			bitmap = mobile.io.NativeAssets.getBitmap(file, false);
 			#else
 			#if MODS_ALLOWED
 			if (sys.FileSystem.exists(file))
@@ -433,7 +433,7 @@ class Paths
 		if(!currentTrackedSounds.exists(file))
 		{
 			#if mobile
-			var sound:Sound = mobile.io.NativeAssets.getSound(file);
+			var sound:Sound = mobile.io.NativeAssets.getSound(file, false);
 			if(sound != null)
 				currentTrackedSounds.set(file, sound);
 			#else
